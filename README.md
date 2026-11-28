@@ -4,6 +4,7 @@ Kumpulan panduan PDF gratis dari konten arul.cg.
 
 | Panduan | Link |
 |---|---|
+| PhoneBox: ponsel Android lama jadi panel meja | https://arulbarker.github.io/panduan/phonebox.pdf |
 | Storyboard Studio Pro: video edukasi Cerita Anak (siklus hidup katak), panduan + link | https://arulbarker.github.io/panduan/app-storyboard-4.pdf |
 | VO Studio: suara AI datar jadi suara iklan lewat Director (panduan + link) | https://arulbarker.github.io/panduan/app-vostudio-2.pdf |
 | AutoClip: 1 video panjang jadi banyak Shorts otomatis | https://arulbarker.github.io/panduan/autoclip.pdf |
