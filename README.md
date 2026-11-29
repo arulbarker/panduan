@@ -4,6 +4,7 @@ Kumpulan panduan PDF gratis dari konten arul.cg.
 
 | Panduan | Link |
 |---|---|
+| Worksheet Kids Studio: bikin labirin & hubungkan titik | https://arulbarker.github.io/panduan/app-worksheet-5.pdf |
 | Lap: rapikan ribuan foto pakai AI di komputer sendiri | https://arulbarker.github.io/panduan/lap.pdf |
 | PhoneBox: ponsel Android lama jadi panel meja | https://arulbarker.github.io/panduan/phonebox.pdf |
 | Storyboard Studio Pro: video edukasi Cerita Anak (siklus hidup katak), panduan + link | https://arulbarker.github.io/panduan/app-storyboard-4.pdf |
