@@ -4,6 +4,7 @@ Kumpulan panduan PDF gratis dari konten arul.cg.
 
 | Panduan | Link |
 |---|---|
+| Lap: rapikan ribuan foto pakai AI di komputer sendiri | https://arulbarker.github.io/panduan/lap.pdf |
 | PhoneBox: ponsel Android lama jadi panel meja | https://arulbarker.github.io/panduan/phonebox.pdf |
 | Storyboard Studio Pro: video edukasi Cerita Anak (siklus hidup katak), panduan + link | https://arulbarker.github.io/panduan/app-storyboard-4.pdf |
 | VO Studio: suara AI datar jadi suara iklan lewat Director (panduan + link) | https://arulbarker.github.io/panduan/app-vostudio-2.pdf |
