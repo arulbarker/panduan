@@ -4,6 +4,7 @@ Kumpulan panduan PDF gratis dari konten arul.cg.
 
 | Panduan | Link |
 |---|---|
+| GenOffice: Office gratis dengan AI di dalam dokumen | https://arulbarker.github.io/panduan/genoffice.pdf |
 | AutoSubs: subtitle otomatis pakai AI di komputer sendiri | https://arulbarker.github.io/panduan/autosubs.pdf |
 | SurfSense: NotebookLM versi offline di komputer sendiri | https://arulbarker.github.io/panduan/surfsense.pdf |
 | Worksheet Kids Studio: bikin labirin & hubungkan titik | https://arulbarker.github.io/panduan/app-worksheet-5.pdf |
