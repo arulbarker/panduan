@@ -4,6 +4,7 @@ Kumpulan panduan PDF gratis dari konten arul.cg.
 
 | Panduan | Link |
 |---|---|
+| AI Modif Studio: 1 foto motor jadi 10 sudut (panduan + link) | https://arulbarker.github.io/panduan/app-modif-5.pdf |
 | GenOffice: Office gratis dengan AI di dalam dokumen | https://arulbarker.github.io/panduan/genoffice.pdf |
 | AutoSubs: subtitle otomatis pakai AI di komputer sendiri | https://arulbarker.github.io/panduan/autosubs.pdf |
 | SurfSense: NotebookLM versi offline di komputer sendiri | https://arulbarker.github.io/panduan/surfsense.pdf |
