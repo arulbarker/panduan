@@ -6,6 +6,7 @@ Kumpulan panduan PDF gratis dari konten arul.cg.
 |---|---|
 | Canvla AI: foto kota siang jadi malam neon (panduan + link) | https://arulbarker.github.io/panduan/app-canvla-4.pdf |
 | AI Modif Studio: 1 foto motor jadi 10 sudut (panduan + link) | https://arulbarker.github.io/panduan/app-modif-5.pdf |
+| OhMyGame: bikin game sendiri dengan ngobrol ke AI | https://arulbarker.github.io/panduan/ohmygame.pdf |
 | Mika: asisten AI di ponsel yang kerja sendiri | https://arulbarker.github.io/panduan/mika.pdf |
 | GenOffice: Office gratis dengan AI di dalam dokumen | https://arulbarker.github.io/panduan/genoffice.pdf |
 | AutoSubs: subtitle otomatis pakai AI di komputer sendiri | https://arulbarker.github.io/panduan/autosubs.pdf |
