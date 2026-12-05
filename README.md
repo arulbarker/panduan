@@ -4,6 +4,7 @@ Kumpulan panduan PDF gratis dari konten arul.cg.
 
 | Panduan | Link |
 |---|---|
+| Affiliate GO: foto produk kecil & pecah jadi tajam (panduan + link) | https://arulbarker.github.io/panduan/app-affgo-3.pdf |
 | Canvla AI: foto kota siang jadi malam neon (panduan + link) | https://arulbarker.github.io/panduan/app-canvla-4.pdf |
 | AI Modif Studio: 1 foto motor jadi 10 sudut (panduan + link) | https://arulbarker.github.io/panduan/app-modif-5.pdf |
 | Strata: AI besar jalan di komputer biasa | https://arulbarker.github.io/panduan/strata.pdf |
