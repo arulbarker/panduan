@@ -4,6 +4,7 @@ Kumpulan panduan PDF gratis dari konten arul.cg.
 
 | Panduan | Link |
 |---|---|
+| Feedz Generator: mode Acak, 1 foto jadi 6 post dengan ide konten baru (panduan + link) | https://arulbarker.github.io/panduan/app-feedz-3.pdf |
 | Recordly: rekam layar langsung jadi video tutorial rapi | https://arulbarker.github.io/panduan/recordly.pdf |
 | Next AI Draw.io: diagram dari 1 kalimat, AI yang menggambar | https://arulbarker.github.io/panduan/nextdrawio.pdf |
 | Affiliate GO: foto produk kecil & pecah jadi tajam (panduan + link) | https://arulbarker.github.io/panduan/app-affgo-3.pdf |
