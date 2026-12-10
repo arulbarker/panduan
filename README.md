@@ -4,6 +4,7 @@ Kumpulan panduan PDF gratis dari konten arul.cg.
 
 | Panduan | Link |
 |---|---|
+| VO Studio: Voice Over + Subtitle SRT | https://arulbarker.github.io/panduan/app-vostudio-3.pdf |
 | Feedz Generator: mode Acak, 1 foto jadi 6 post dengan ide konten baru (panduan + link) | https://arulbarker.github.io/panduan/app-feedz-3.pdf |
 | LightCraft: edit foto ala Lightroom, gratis & open source | https://arulbarker.github.io/panduan/lightcraft.pdf |
 | Recordly: rekam layar langsung jadi video tutorial rapi | https://arulbarker.github.io/panduan/recordly.pdf |
