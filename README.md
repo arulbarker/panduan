@@ -4,6 +4,8 @@ Kumpulan panduan PDF gratis dari konten arul.cg.
 
 | Panduan | Link |
 |---|---|
+| Yogurt: Catatan Rapat AI di Komputer Sendiri | https://arulbarker.github.io/panduan/yogurt.pdf |
+| Storyboard Studio Pro: Video DIY Botol Plastik | https://arulbarker.github.io/panduan/app-storyboard-5.pdf |
 | Invoke: Gambar & Video AI di Komputer Sendiri | https://arulbarker.github.io/panduan/invokeai.pdf |
 | VO Studio: Voice Over + Subtitle SRT | https://arulbarker.github.io/panduan/app-vostudio-3.pdf |
 | Feedz Generator: mode Acak, 1 foto jadi 6 post dengan ide konten baru (panduan + link) | https://arulbarker.github.io/panduan/app-feedz-3.pdf |
