@@ -1,0 +1,73 @@
+<div style="font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;max-width:600px;width:100%;margin:0 auto;box-sizing:border-box;padding:10px;background-color:#0E1210;color:#F3F7F4;border-radius:12px;">
+
+  <div style="background-color:#3BE477;border:2px solid #0E1210;border-radius:10px;margin-bottom:12px;padding:9px 14px;text-align:center;">
+    <p style="margin:0;font-size:12px;font-weight:900;color:#0E1210;line-height:1.45;">3 VIDEO SINGKAT · LANGSUNG BISA DITONTON · BISA DARI HP</p>
+  </div>
+
+  <div style="background-color:#161C19;border:2px solid #263029;border-radius:14px;overflow:hidden;margin-bottom:14px;box-shadow:6px 6px 0 #3BE477;">
+    <div style="font-size:0;line-height:0;background-color:#0E1210;">
+      <div style="width:50%;display:inline-block;vertical-align:top;"><img src="https://arulbarker.github.io/panduan/aset/ecourse-animasi/channel-holdout.jpg" alt="Editan channel Holdout" style="width:100%;display:block;"></div>
+      <div style="width:50%;display:inline-block;vertical-align:top;"><img src="https://arulbarker.github.io/panduan/aset/ecourse-animasi/channel-aftershock.jpg" alt="Editan channel Aftershock" style="width:100%;display:block;"></div>
+    </div>
+    <div style="padding:20px 18px 18px;text-align:center;">
+      <div style="display:inline-block;background-color:#3BE477;color:#0E1210;font-weight:900;font-size:11px;padding:5px 14px;border-radius:20px;margin-bottom:12px;letter-spacing:.6px;">KELAS SINGKAT · TANPA CODING</div>
+      <p style="font-size:22px;font-weight:900;color:#F3F7F4;margin:0 0 10px;line-height:1.3;">Maksimalkan <span style="color:#3BE477;">AI</span> untuk Peluang <span style="color:#3BE477;">Cuan</span> dari Konten</p>
+      <p style="margin:0;font-size:13px;font-weight:600;color:#C9D3CD;line-height:1.6;">Belajar memakai AI seperti yang Arul lakukan untuk channel-nya: menemukan ide yang memang dicari orang, membaca pola video yang ramai, lalu menulis naskah yang siap dibuat jadi video.</p>
+    </div>
+  </div>
+
+  <a href="https://lynk.id/arullagi/7d16mvplgzzg/checkout" style="display:block;width:100%;background-color:#3BE477;color:#0E1210;text-align:center;padding:16px;font-size:15px;font-weight:900;border:2px solid #0E1210;border-radius:12px;box-shadow:5px 5px 0 #F3F7F4;box-sizing:border-box;margin-bottom:14px;line-height:1.4;text-decoration:none;">IKUT KELASNYA SEKARANG<br><span style="font-size:11px;font-weight:700;">Cuma Rp99.000 · sekali bayar</span></a>
+
+  <div style="background-color:#161C19;border:2px solid #263029;border-radius:14px;padding:20px 18px;margin-bottom:14px;">
+    <div style="display:inline-block;background-color:#3BE477;color:#0E1210;font-weight:900;font-size:11px;padding:5px 14px;border-radius:20px;margin-bottom:12px;letter-spacing:.5px;">ISI KELAS</div>
+    <div style="border:2px solid #3BE477;border-radius:10px;padding:14px;margin-bottom:10px;background-color:#13201A;">
+      <p style="margin:0 0 4px;font-size:14px;font-weight:900;color:#3BE477;">VIDEO 1 · Ide yang memang dicari orang</p>
+      <p style="margin:0;font-size:12px;color:#C9D3CD;font-weight:500;line-height:1.7;">Membaca saran pencarian YouTube, menemukan video yang ramai, lalu meminta AI membuat 10 judul baru untuk topikmu.</p>
+    </div>
+    <div style="border:2px solid #3BE477;border-radius:10px;padding:14px;margin-bottom:10px;background-color:#13201A;">
+      <p style="margin:0 0 4px;font-size:14px;font-weight:900;color:#3BE477;">VIDEO 2 · Bedah pola video ramai</p>
+      <p style="margin:0;font-size:12px;color:#C9D3CD;font-weight:500;line-height:1.7;">Meniru pola dengan aman, bukan menjiplak. Contohnya video animasi Arul yang ditonton ratusan ribu kali.</p>
+    </div>
+    <div style="border:2px solid #3BE477;border-radius:10px;padding:14px;background-color:#13201A;">
+      <p style="margin:0 0 4px;font-size:14px;font-weight:900;color:#3BE477;">VIDEO 3 · Naskah 5 tahap bersama AI</p>
+      <p style="margin:0;font-size:12px;color:#C9D3CD;font-weight:500;line-height:1.7;">Hook, janji, isi, kejutan, ajakan. Dari lembar kerja 5 kotak jadi naskah per adegan yang siap dibuat.</p>
+    </div>
+  </div>
+
+  <div style="background-color:#161C19;border:2px solid #263029;border-radius:14px;padding:20px 18px;margin-bottom:14px;">
+    <p style="font-size:17px;font-weight:900;color:#F3F7F4;margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid #263029;">Yang kamu dapat</p>
+    <p style="margin:0 0 10px;font-size:13px;font-weight:700;color:#F3F7F4;line-height:1.5;"><span style="color:#3BE477;">✓</span> 3 video materi dengan layar asli, bukan slide kosong</p>
+    <p style="margin:0 0 10px;font-size:13px;font-weight:700;color:#F3F7F4;line-height:1.5;"><span style="color:#3BE477;">✓</span> PDF lembar kerja naskah + kartu prompt siap salin</p>
+    <p style="margin:0 0 10px;font-size:13px;font-weight:700;color:#F3F7F4;line-height:1.5;"><span style="color:#3BE477;">✓</span> Web kelas pribadi, masuk dengan email pembelian</p>
+    <p style="margin:0;font-size:13px;font-weight:700;color:#F3F7F4;line-height:1.5;"><span style="color:#3BE477;">✓</span> Cocok untuk pemula non-IT: cukup HP atau laptop + akun AI</p>
+  </div>
+
+  <div style="background-color:#161C19;border:2px solid #263029;border-radius:14px;padding:20px 18px;margin-bottom:14px;">
+    <p style="font-size:17px;font-weight:900;color:#F3F7F4;margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid #263029;">Pertanyaan yang sering ditanya</p>
+    <div style="border-left:4px solid #3BE477;padding:11px 14px;margin-bottom:10px;background-color:#1C2320;border-radius:0 10px 10px 0;"><p style="margin:0 0 5px;font-size:14px;font-weight:900;color:#F3F7F4;">Harus pakai AI berbayar?</p><p style="margin:0;font-size:12px;color:#C9D3CD;font-weight:500;line-height:1.6;">Tidak. Untuk latihan di kelas ini, AI versi gratis sudah bisa dipakai.</p></div>
+    <div style="border-left:4px solid #3BE477;padding:11px 14px;margin-bottom:10px;background-color:#1C2320;border-radius:0 10px 10px 0;"><p style="margin:0 0 5px;font-size:14px;font-weight:900;color:#F3F7F4;">Kelas ini isinya apa saja?</p><p style="margin:0;font-size:12px;color:#C9D3CD;font-weight:500;line-height:1.6;">Fokus pada ide dan naskah: dari menemukan topik sampai naskah per adegan yang siap dibuat jadi video.</p></div>
+    <div style="border-left:4px solid #3BE477;padding:11px 14px;background-color:#1C2320;border-radius:0 10px 10px 0;"><p style="margin:0 0 5px;font-size:14px;font-weight:900;color:#F3F7F4;">Setelah bayar, bagaimana cara masuk?</p><p style="margin:0;font-size:12px;color:#C9D3CD;font-weight:500;line-height:1.6;">Akses web kelas dikirim ke email pembelianmu <strong style="color:#F3F7F4;">maksimal 1×24 jam setelah pembayaran</strong>. Masuk dengan email yang dipakai saat membeli.</p></div>
+  </div>
+
+  <div style="background:linear-gradient(160deg,#14261B,#0E1210);border:3px solid #3BE477;border-radius:14px;padding:26px 18px;margin-bottom:14px;box-shadow:6px 6px 0 #3BE477;text-align:center;">
+    <div style="display:inline-block;background-color:#3BE477;color:#0E1210;font-weight:900;font-size:12px;padding:7px 18px;border-radius:20px;margin-bottom:16px;">HARGA KELAS</div>
+    <p style="margin:0 0 2px;font-size:13px;font-weight:700;color:#8C9A92;text-decoration:line-through;">Harga normal: Rp199.000</p>
+    <p style="margin:0 0 4px;font-size:44px;font-weight:900;color:#F3F7F4;line-height:1.1;">Rp99.000</p>
+    <p style="margin:0 0 16px;font-size:13px;font-weight:700;color:#C9D3CD;">Sekali bayar · 3 video + PDF lembar kerja</p>
+    <a href="https://lynk.id/arullagi/7d16mvplgzzg/checkout" style="display:block;width:100%;background-color:#3BE477;color:#0E1210;text-align:center;padding:14px;font-size:15px;font-weight:900;border:2px solid #0E1210;border-radius:12px;box-sizing:border-box;text-decoration:none;">AMBIL KELASNYA</a>
+  </div>
+
+  <div style="background-color:#201013;border:2px solid #FF6B6B;border-radius:14px;padding:18px;margin-bottom:14px;">
+    <p style="font-size:14px;font-weight:900;color:#FF9AA6;margin:0 0 10px;">Syarat &amp; ketentuan</p>
+    <p style="margin:0 0 8px;font-size:12px;color:#FFCAD1;font-weight:500;line-height:1.7;">• Produk digital: akses dikirim maksimal 1×24 jam setelah pembayaran dan tidak dapat dikembalikan.</p>
+    <p style="margin:0;font-size:12px;color:#FFCAD1;font-weight:500;line-height:1.7;">• Akses untuk satu orang dan satu email. Berbagi akun dapat membuat akses dinonaktifkan.</p>
+  </div>
+
+  <div style="background-color:#090C0A;border:2px solid #263029;border-radius:14px;padding:18px;text-align:center;">
+    <p style="margin:0 0 6px;font-size:15px;font-weight:900;color:#3BE477;">Maksimalkan AI untuk Peluang Cuan</p>
+    <p style="margin:0 0 8px;font-size:12px;font-weight:600;color:#C9D3CD;">3 video · lembar kerja · kelas singkat</p>
+    <div style="height:1px;background:#263029;margin:10px 0;"></div>
+    <p style="margin:0;font-size:10px;color:#8C9A92;">© 2026 arul.cg · Mandor AI · lynk.id/arullagi</p>
+  </div>
+
+</div>
