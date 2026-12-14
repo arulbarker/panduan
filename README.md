@@ -4,6 +4,8 @@ Kumpulan panduan PDF gratis dari konten arul.cg.
 
 | Panduan | Link |
 |---|---|
+| Ultimate Vocal Remover 6: Pisahkan Vokal dari Musik pakai AI | https://arulbarker.github.io/panduan/uvr.pdf |
+| Worksheet Kids Studio: Worksheet Berhitung Anak | https://arulbarker.github.io/panduan/app-worksheet-6.pdf |
 | Yogurt: Catatan Rapat AI di Komputer Sendiri | https://arulbarker.github.io/panduan/yogurt.pdf |
 | Storyboard Studio Pro: Video DIY Botol Plastik | https://arulbarker.github.io/panduan/app-storyboard-5.pdf |
 | Invoke: Gambar & Video AI di Komputer Sendiri | https://arulbarker.github.io/panduan/invokeai.pdf |
