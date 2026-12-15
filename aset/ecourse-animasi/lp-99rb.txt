@@ -20,43 +20,39 @@
 
   <div style="background-color:#161C19;border:2px solid #263029;border-radius:14px;padding:20px 18px;margin-bottom:14px;">
     <div style="display:inline-block;background-color:#3BE477;color:#0E1210;font-weight:900;font-size:11px;padding:5px 14px;border-radius:20px;margin-bottom:10px;letter-spacing:.5px;">HASIL KARYA ARUL + AI</div>
-    <p style="margin:0 0 14px;font-size:12px;color:#C9D3CD;font-weight:500;line-height:1.6;">Beberapa video yang dibuat dengan bantuan AI memakai alur ide dan naskah seperti di kelas ini. Klik untuk menonton di YouTube:</p>
+    <p style="margin:0 0 14px;font-size:12px;color:#C9D3CD;font-weight:500;line-height:1.6;">Beberapa video yang dibuat dengan bantuan AI memakai alur ide dan naskah seperti di kelas ini. Tonton langsung di sini:</p>
 
-    <a href="https://youtu.be/INQVfNZ7U40?si=i9FvTPC3q9_VZWAs" target="_blank" rel="noopener noreferrer" style="display:block;text-decoration:none;border:2px solid #263029;border-radius:12px;overflow:hidden;margin-bottom:12px;background-color:#13201A;">
-      <img src="https://img.youtube.com/vi/INQVfNZ7U40/mqdefault.jpg" alt="Monster Pemburu Suara: 30 Hari Dilarang Bersuara di Kampung Sound Horeg" style="width:100%;display:block;">
+    <div style="border:2px solid #263029;border-radius:12px;overflow:hidden;margin-bottom:12px;background-color:#13201A;">
+      <div style="position:relative;width:100%;padding-bottom:56.25%;height:0;background-color:#000;"><iframe src="https://www.youtube.com/embed/INQVfNZ7U40?rel=0&amp;playsinline=1" title="Video YouTube" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
       <div style="padding:12px 14px;">
         <p style="margin:0 0 4px;font-size:11px;font-weight:800;color:#3BE477;letter-spacing:.4px;">HOL DOUT · 480 rb+ views</p>
-        <p style="margin:0 0 6px;font-size:13px;font-weight:800;color:#F3F7F4;line-height:1.45;">Monster Pemburu Suara: 30 Hari Dilarang Bersuara di Kampung Sound Horeg</p>
-        <p style="margin:0;font-size:11px;font-weight:700;color:#8C9A92;">▶ Tonton di YouTube</p>
+        <p style="margin:0;font-size:13px;font-weight:800;color:#F3F7F4;line-height:1.45;">Monster Pemburu Suara: 30 Hari Dilarang Bersuara di Kampung Sound Horeg</p>
       </div>
-    </a>
+    </div>
 
-    <a href="https://youtu.be/NBQA_Z4EBHI?si=WuP_Fc7ZHZFmOBFM" target="_blank" rel="noopener noreferrer" style="display:block;text-decoration:none;border:2px solid #263029;border-radius:12px;overflow:hidden;margin-bottom:12px;background-color:#13201A;">
-      <img src="https://img.youtube.com/vi/NBQA_Z4EBHI/mqdefault.jpg" alt="POV: Tsunami Datang 20 Menit Lagi, Kamu yang Tentukan Siapa yang Selamat" style="width:100%;display:block;">
+    <div style="border:2px solid #263029;border-radius:12px;overflow:hidden;margin-bottom:12px;background-color:#13201A;">
+      <div style="position:relative;width:100%;padding-bottom:56.25%;height:0;background-color:#000;"><iframe src="https://www.youtube.com/embed/NBQA_Z4EBHI?rel=0&amp;playsinline=1" title="Video YouTube" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
       <div style="padding:12px 14px;">
         <p style="margin:0 0 4px;font-size:11px;font-weight:800;color:#3BE477;letter-spacing:.4px;">AFTERSHOCK · 330 rb+ views</p>
-        <p style="margin:0 0 6px;font-size:13px;font-weight:800;color:#F3F7F4;line-height:1.45;">POV: Tsunami Datang 20 Menit Lagi, Kamu yang Tentukan Siapa yang Selamat</p>
-        <p style="margin:0;font-size:11px;font-weight:700;color:#8C9A92;">▶ Tonton di YouTube</p>
+        <p style="margin:0;font-size:13px;font-weight:800;color:#F3F7F4;line-height:1.45;">POV: Tsunami Datang 20 Menit Lagi, Kamu yang Tentukan Siapa yang Selamat</p>
       </div>
-    </a>
+    </div>
 
-    <a href="https://youtu.be/D6nrZ58GGt0?si=cce7ZMQFt_RfIdx0" target="_blank" rel="noopener noreferrer" style="display:block;text-decoration:none;border:2px solid #263029;border-radius:12px;overflow:hidden;margin-bottom:12px;background-color:#13201A;">
-      <img src="https://img.youtube.com/vi/D6nrZ58GGt0/mqdefault.jpg" alt="School Bus Eater vs Semi Truck Eater: Tung Tung Tung Sahur Is Trapped Inside" style="width:100%;display:block;">
+    <div style="border:2px solid #263029;border-radius:12px;overflow:hidden;margin-bottom:12px;background-color:#13201A;">
+      <div style="position:relative;width:100%;padding-bottom:56.25%;height:0;background-color:#000;"><iframe src="https://www.youtube.com/embed/D6nrZ58GGt0?rel=0&amp;playsinline=1" title="Video YouTube" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
       <div style="padding:12px 14px;">
         <p style="margin:0 0 4px;font-size:11px;font-weight:800;color:#3BE477;letter-spacing:.4px;">WACKY MAYHEM · 202 rb+ views</p>
-        <p style="margin:0 0 6px;font-size:13px;font-weight:800;color:#F3F7F4;line-height:1.45;">School Bus Eater vs Semi Truck Eater: Tung Tung Tung Sahur Is Trapped Inside</p>
-        <p style="margin:0;font-size:11px;font-weight:700;color:#8C9A92;">▶ Tonton di YouTube</p>
+        <p style="margin:0;font-size:13px;font-weight:800;color:#F3F7F4;line-height:1.45;">School Bus Eater vs Semi Truck Eater: Tung Tung Tung Sahur Is Trapped Inside</p>
       </div>
-    </a>
+    </div>
 
-    <a href="https://youtu.be/nLdI1ZQFF3k?si=BvOzTGoRyJx1i7Em" target="_blank" rel="noopener noreferrer" style="display:block;text-decoration:none;border:2px solid #263029;border-radius:12px;overflow:hidden;background-color:#13201A;">
-      <img src="https://img.youtube.com/vi/nLdI1ZQFF3k/mqdefault.jpg" alt="Upin & Ipin Dibantu 3 Ultraman Lawan 3 Raksasa! Durian Runtuh Diserang Monster" style="width:100%;display:block;">
+    <div style="border:2px solid #263029;border-radius:12px;overflow:hidden;background-color:#13201A;">
+      <div style="position:relative;width:100%;padding-bottom:56.25%;height:0;background-color:#000;"><iframe src="https://www.youtube.com/embed/nLdI1ZQFF3k?rel=0&amp;playsinline=1" title="Video YouTube" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
       <div style="padding:12px 14px;">
         <p style="margin:0 0 4px;font-size:11px;font-weight:800;color:#3BE477;letter-spacing:.4px;">BOCIL PREMIUM · 53 rb+ views</p>
-        <p style="margin:0 0 6px;font-size:13px;font-weight:800;color:#F3F7F4;line-height:1.45;">Upin &amp; Ipin Dibantu 3 Ultraman Lawan 3 Raksasa! Durian Runtuh Diserang Monster</p>
-        <p style="margin:0;font-size:11px;font-weight:700;color:#8C9A92;">▶ Tonton di YouTube</p>
+        <p style="margin:0;font-size:13px;font-weight:800;color:#F3F7F4;line-height:1.45;">Upin &amp; Ipin Dibantu 3 Ultraman Lawan 3 Raksasa! Durian Runtuh Diserang Monster</p>
       </div>
-    </a>
+    </div>
   </div>
 
   <div style="background-color:#161C19;border:2px solid #263029;border-radius:14px;padding:20px 18px;margin-bottom:14px;">
