@@ -4,6 +4,7 @@ Kumpulan panduan PDF gratis dari konten arul.cg.
 
 | Panduan | Link |
 |---|---|
+| AI Modif Studio — Mobil Standar Jadi Ceper | https://arulbarker.github.io/panduan/app-modif-6.pdf |
 | Hex: Ngomong Langsung Jadi Teks pakai AI | https://arulbarker.github.io/panduan/hex.pdf |
 | Ultimate Vocal Remover 6: Pisahkan Vokal dari Musik pakai AI | https://arulbarker.github.io/panduan/uvr.pdf |
 | Worksheet Kids Studio: Worksheet Berhitung Anak | https://arulbarker.github.io/panduan/app-worksheet-6.pdf |
