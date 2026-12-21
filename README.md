@@ -4,6 +4,8 @@ Kumpulan panduan PDF gratis dari konten arul.cg.
 
 | Panduan | Link |
 |---|---|
+| Mimik: rekam klik jadi panduan langkah demi langkah | https://arulbarker.github.io/panduan/mimik.pdf |
+| REAL Video Enhancer: video jadi mulus pakai AI, gratis di PC | https://arulbarker.github.io/panduan/real-video-enhancer.pdf |
 | Feedz Generator: caption + hashtag otomatis untuk tiap post (panduan + link) | https://arulbarker.github.io/panduan/app-feedz-4.pdf |
 | Affiliate Go: sketsa jadi foto katalog (panduan + link) | https://arulbarker.github.io/panduan/app-affgo-4.pdf |
 | Canvla AI Studio Kustom: 1 kalimat jadi kembang api (panduan + link) | https://arulbarker.github.io/panduan/app-canvla-5.pdf |
