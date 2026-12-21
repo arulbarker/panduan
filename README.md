@@ -4,6 +4,7 @@ Kumpulan panduan PDF gratis dari konten arul.cg.
 
 | Panduan | Link |
 |---|---|
+| Canvla AI Studio Kustom: 1 kalimat jadi kembang api (panduan + link) | https://arulbarker.github.io/panduan/app-canvla-5.pdf |
 | AI Modif Studio — Mobil Standar Jadi Ceper | https://arulbarker.github.io/panduan/app-modif-6.pdf |
 | VectorCraft: Alternatif Illustrator Gratis | https://arulbarker.github.io/panduan/vectorcraft.pdf |
 | Hex: Ngomong Langsung Jadi Teks pakai AI | https://arulbarker.github.io/panduan/hex.pdf |
