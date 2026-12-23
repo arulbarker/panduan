@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Audio TikDance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap">
+<style>
+:root{
+  --kuning:#ffc21f; --merah:#e8371c; --ungu:#2b0b4b; --ungu-tua:#1c0634;
+  --merah-muda:#ffd9cf; --mint:#a9f5e1; --putih:#fffaf0;
+  --judul:"Bowlby One",Impact,sans-serif; --isi:"Plus Jakarta Sans",system-ui,sans-serif;
+  --tepi:clamp(20px,5vw,64px);
+}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font:500 16px/1.5 var(--isi);color:var(--ungu);background:var(--merah);overflow:hidden}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+:focus-visible{outline:3px solid var(--kuning);outline-offset:-3px}
+body{color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:start}
+.kolom{display:grid;gap:8px}
+h2{font-size:15px;font-weight:800}
+button{display:flex;align-items:center;gap:10px;min-height:56px;padding:6px 10px;border-radius:12px;background:#b92109;text-align:left;font-weight:700;font-size:14px;line-height:1.25}
+i{flex:0 0 13px;height:15px;background:var(--kuning);clip-path:polygon(0 0,100% 50%,0 100%)}
+small{display:block;font-weight:500;font-size:12px}
+.putar{background:var(--ungu)}
+.putar i{clip-path:polygon(0 0,35% 0,35% 100%,65% 100%,65% 0,100% 0,100% 100%,0 100%)}
+</style>
+</head>
+<body>
+<div class="kolom"><h2>6 musik latar</h2>
+<button data-audio="musik-1"><i></i><span>DJ Goyang<small>terpasang</small></span></button>
+<button data-audio="musik-2"><i></i><span>Koplo Ceria</span></button>
+<button data-audio="musik-3"><i></i><span>Pop Ceria</span></button>
+<button data-audio="musik-4"><i></i><span>EDM Pesta</span></button>
+<button data-audio="musik-5"><i></i><span>Funk Disko</span></button>
+<button data-audio="musik-6"><i></i><span>Santai Lo-Fi</span></button>
+</div>
+<div class="kolom"><h2>6 efek suara gift</h2>
+<button data-audio="efek-1"><i></i><span>Koin<small>gift kecil</small></span></button>
+<button data-audio="efek-3"><i></i><span>Kilau<small>gift sedang</small></span></button>
+<button data-audio="efek-5"><i></i><span>Fanfare<small>gift besar</small></span></button>
+<button data-audio="efek-6"><i></i><span>Ledakan Confetti<small>gift terbesar</small></span></button>
+<button data-audio="efek-2"><i></i><span>Pop Lucu</span></button>
+<button data-audio="efek-4"><i></i><span>Naik Level</span></button>
+</div>
+<script>
+const pemutar = new Audio();
+let aktif = null;
+function henti() { pemutar.pause(); if (aktif) aktif.classList.remove('putar'); aktif = null; }
+pemutar.onended = pemutar.onerror = henti;
+document.querySelectorAll('button').forEach(b => b.onclick = () => {
+  const sama = aktif === b;
+  henti();
+  if (sama) return;
+  aktif = b;
+  b.classList.add('putar');
+  pemutar.src = `aset/${b.dataset.audio}.mp3`;
+  pemutar.play().catch(e => { if (e.name !== 'AbortError') henti(); });
+});
+</script>
+</body>
+</html>

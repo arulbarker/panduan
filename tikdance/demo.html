@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Demo TikDance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap">
+<style>
+:root{
+  --kuning:#ffc21f; --merah:#e8371c; --ungu:#2b0b4b; --ungu-tua:#1c0634;
+  --merah-muda:#ffd9cf; --mint:#a9f5e1; --putih:#fffaf0;
+  --judul:"Bowlby One",Impact,sans-serif; --isi:"Plus Jakarta Sans",system-ui,sans-serif;
+  --tepi:clamp(20px,5vw,64px);
+}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font:500 16px/1.5 var(--isi);color:var(--ungu);background:var(--kuning);overflow:hidden}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+:focus-visible{outline:3px solid var(--merah);outline-offset:-3px}
+.demo{width:100%;max-width:390px;margin-inline:auto}
+.hp{position:relative;aspect-ratio:10/11;border-radius:28px;overflow:hidden;border:8px solid var(--ungu-tua);background:#d7a183 url(aset/diam.jpg) top/cover}
+.hp video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0}
+.hp video.main{opacity:1}
+.lapis{position:absolute;left:4%;right:4%;bottom:3%;display:grid;gap:7px;color:#fff;font-size:13px;line-height:1.35;pointer-events:none}
+.kotak{background:rgba(43,16,72,.76);border-radius:10px;padding:8px 11px}
+.top3{width:56%}
+.top3 b,.label{color:#ff8a5c;font-size:11.5px;font-weight:800}
+.top3 div{display:flex;justify-content:space-between;font-weight:700}
+.top3 div span:last-child,.meter span:last-child{color:var(--mint);font-variant-numeric:tabular-nums}
+.meter div:first-child{display:flex;justify-content:space-between;font-weight:800;margin-bottom:6px}
+.alur{height:11px;border-radius:9px;background:rgba(255,255,255,.24);overflow:hidden}
+.alur i{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;border-radius:9px;background:linear-gradient(90deg,#ff6b35,#ffc83d);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.sekarang{display:flex;gap:12px;align-items:center;min-height:50px}
+.sekarang strong{display:block;font-size:14px}
+.suara{position:absolute;right:12px;top:12px;min-height:40px;padding:6px 13px;border-radius:20px;background:rgba(28,6,52,.8);color:#fff;font-size:13px;font-weight:700}
+.gift{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:9px}
+.gift button{min-height:88px;padding:9px 4px;border-radius:16px;background:var(--putih);box-shadow:0 5px 0 rgba(43,11,75,.9);font-weight:800;font-size:14px;line-height:1.25;transition:transform .12s,box-shadow .12s}
+.gift button span{display:block;font-size:27px;line-height:1.25}
+.gift button small{display:block;font-weight:500;font-size:12.5px}
+.gift button:active,.gift button[aria-pressed=true]{transform:translateY(4px);box-shadow:0 1px 0 rgba(43,11,75,.9)}
+.gift button[aria-pressed=true]{background:var(--ungu);color:#fff}
+.ajak{text-align:center;font-weight:800;margin-top:9px}
+.demo .kecil{text-align:center;margin-top:14px;font-size:13px}
+
+.demo{height:100%;max-width:400px;display:flex;flex-direction:column;padding:0 2px 6px}
+.hp{flex:1;aspect-ratio:auto;min-height:0}
+.demo .kecil{font-size:12.5px;margin-top:12px;line-height:1.4}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="demo" id="demo">
+      <div class="hp">
+        <video id="v-diam" class="main" src="aset/diam.mp4" poster="aset/diam.jpg" muted loop playsinline autoplay aria-label="Karakter AI berdiri santai menunggu gift"></video>
+        <video id="v-rose" data-src="aset/reaksi.mp4" muted playsinline preload="none" aria-label="Karakter AI menyapa pengirim gift"></video>
+        <video id="v-finger" data-src="aset/joget.mp4" muted playsinline preload="none" aria-label="Karakter AI joget"></video>
+        <video id="v-galaxy" data-src="aset/final.mp4" muted playsinline preload="none" aria-label="Karakter AI joget final"></video>
+        <div class="lapis" aria-hidden="true">
+          <div class="kotak top3"><b>TOP REQUEST</b><div id="papan" style="display:block"></div></div>
+          <div class="kotak meter">
+            <div><span id="m-judul">METERAN HEBOH</span><span id="m-angka">50/500</span></div>
+            <div class="alur"><i id="m-isi"></i></div>
+          </div>
+          <div class="kotak sekarang"><span class="label" id="s-label">MENUNGGU</span><span id="s-isi"><strong>Kirim gift untuk request lagu!</strong></span></div>
+        </div>
+        <button class="suara" id="suara" aria-pressed="false">Nyalakan suara</button>
+      </div>
+      <p class="ajak">Coba kirim gift:</p>
+      <div class="gift">
+        <button data-gift="rose" aria-pressed="false"><span aria-hidden="true">🌹</span>Rose<small>1 koin</small></button>
+        <button data-gift="finger" aria-pressed="false"><span aria-hidden="true">🫰</span>Finger Heart<small>5 koin</small></button>
+        <button data-gift="galaxy" aria-pressed="false"><span aria-hidden="true">🌌</span>Galaxy<small>1.000 koin</small></button>
+      </div>
+      <p class="kecil">Simulasi singkat memakai video asli dari paket. Nama penonton hanya contoh.</p>
+    </div>
+<script>
+const $ = id => document.getElementById(id);
+
+
+const GIFT = {
+  rose:   {nama: 'Rose', koin: 1, aksi: 'Reaksi'},
+  finger: {nama: 'Finger Heart', koin: 5, aksi: 'Joget'},
+  galaxy: {nama: 'Galaxy', koin: 1000, aksi: 'Joget final'},
+};
+const TARGET = 500;
+const skor = {'@ani.dance': 30, '@budi_s': 20, '@kamu': 0};
+let koin = 50, bersuara = false, disentuh = false;
+const diam = $('v-diam');
+
+function gambarPapan() {
+  $('papan').innerHTML = Object.entries(skor).sort((a, b) => b[1] - a[1])
+    .map(([n, k], i) => `<div><span>${i + 1}. ${n}</span><span>${k}</span></div>`).join('');
+}
+function gambarMeter() {
+  const penuh = koin >= TARGET;
+  $('m-judul').textContent = penuh ? 'PENUH! JOGET FINAL' : 'METERAN HEBOH';
+  $('m-angka').textContent = penuh ? '' : `${koin}/${TARGET}`;
+  $('m-isi').style.transform = `scaleX(${Math.min(koin / TARGET, 1)})`;
+}
+function tampilkan(v) {
+  document.querySelectorAll('.hp video').forEach(x => {
+    x.classList.toggle('main', x === v);
+    if (x !== v && x !== diam) x.pause();
+  });
+}
+function muat(v) { if (!v.src) { v.src = v.dataset.src; v.preload = 'auto'; } }
+function santai() {
+  if (koin >= TARGET) { koin = 0; gambarMeter(); }
+  diam.play().catch(() => {});
+  tampilkan(diam);
+  document.querySelectorAll('.gift button').forEach(b => b.setAttribute('aria-pressed', 'false'));
+  $('s-label').textContent = 'MENUNGGU';
+  $('s-isi').innerHTML = '<strong>Kirim gift untuk request lagu!</strong>';
+}
+function kirim(kunci, dari) {
+  const g = GIFT[kunci], v = $('v-' + kunci);
+  if (koin >= TARGET) koin = 0;
+  koin += g.koin;
+  skor[dari] += g.koin;
+  gambarPapan(); gambarMeter();
+  document.querySelectorAll('.gift button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.gift === kunci)));
+  $('s-label').textContent = 'SEKARANG';
+  $('s-isi').innerHTML = `<strong>${g.aksi}: ${g.nama}</strong>${dari}`;
+  muat(v);
+  v.muted = !bersuara;
+  v.currentTime = 0;
+  v.onended = santai;
+  v.onerror = santai;
+  v.onplaying = () => tampilkan(v);
+  v.play().catch(e => { if (e.name !== 'AbortError') santai(); });
+}
+document.querySelectorAll('.gift button').forEach(b => b.onclick = () => {
+  disentuh = true;
+  kirim(b.dataset.gift, '@kamu');
+});
+$('suara').onclick = () => {
+  bersuara = !bersuara;
+  document.querySelectorAll('.hp video').forEach(v => { if (v !== diam) v.muted = !bersuara; });
+  $('suara').textContent = bersuara ? 'Matikan suara' : 'Nyalakan suara';
+  $('suara').setAttribute('aria-pressed', String(bersuara));
+};
+
+gambarPapan(); gambarMeter();
+addEventListener('load', () => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { diam.pause(); return; }
+  setTimeout(() => { if (!disentuh) kirim('finger', '@ani.dance'); }, 2500);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TikDance AI: penonton kirim gift, karakter langsung joget</title>
+<meta name="description" content="Aplikasi Windows untuk Live TikTok. Gift masuk, karakter AI bereaksi dan joget otomatis. Rp199.000 sekali bayar, pakai selamanya.">
+<meta name="theme-color" content="#ffc21f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Penonton kirim gift, karakter AI langsung joget">
+<meta property="og:description" content="Aplikasi Windows untuk Live TikTok. Rp199.000 sekali bayar, pakai selamanya.">
+<meta property="og:image" content="https://arulbarker.github.io/panduan/tikdance/aset/sampul.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23e8371c'/><path d='M12 8v16l12-8z' fill='%23ffc21f'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap">
+<link rel="preload" as="image" href="aset/diam.jpg">
+<style>
+:root{
+  --kuning:#ffc21f; --merah:#e8371c; --ungu:#2b0b4b; --ungu-tua:#1c0634;
+  --merah-muda:#ffd9cf; --mint:#a9f5e1; --putih:#fffaf0;
+  --judul:"Bowlby One",Impact,sans-serif; --isi:"Plus Jakarta Sans",system-ui,sans-serif;
+  --tepi:clamp(20px,5vw,64px);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:500 17px/1.6 var(--isi);color:var(--ungu);background:var(--kuning);overflow-x:hidden;padding-bottom:76px}
+img,video{display:block;max-width:100%;height:auto}
+.satu{margin-right:-.13em}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--merah);outline-offset:3px;border-radius:6px}
+h1,h2{font-family:var(--judul);font-weight:400;line-height:1.04;text-wrap:balance}
+h2{font-size:clamp(30px,5.4vw,58px)}
+h3{font-size:20px;font-weight:800;line-height:1.3}
+p{text-wrap:pretty}
+.wadah{max-width:1120px;margin:auto;padding-inline:var(--tepi)}
+section{padding-block:clamp(60px,9vw,112px)}
+.pengantar{max-width:56ch;margin-top:16px}
+
+.beli{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:14px 28px;border-radius:14px;background:var(--merah);color:#fff;font-weight:800;font-size:18px;line-height:1.2;text-align:center;text-decoration:none;box-shadow:0 6px 0 #9f1d08;transition:transform .12s,box-shadow .12s}
+.beli:hover{transform:translateY(2px);box-shadow:0 4px 0 #9f1d08}
+.beli:active{transform:translateY(6px);box-shadow:0 0 0 #9f1d08}
+
+/* umbul-umbul */
+.umbul{height:32px;
+  display:flex;overflow:hidden}
+.umbul i{flex:0 0 44px;height:90%;clip-path:polygon(0 0,100% 0,50% 100%);background:var(--merah)}
+.umbul i:nth-child(3n+2){background:var(--ungu)}
+.umbul i:nth-child(3n){background:var(--putih)}
+
+.pembuka{padding-block:12px clamp(56px,8vw,96px)}
+.pembuka .wadah{display:grid;gap:20px}
+.merek{font-family:var(--judul);font-size:17px;margin-bottom:12px}
+h1{font-size:min(9.3vw,64px)}
+h1 em{font-style:normal;color:var(--merah)}
+.pembuka .pengantar{font-size:18px;margin-top:0}
+.harga-atas{margin:22px 0 20px;font-weight:700}
+.harga-atas b{font-family:var(--judul);font-weight:400;font-size:28px;margin-right:8px}
+.kecil{font-size:14px;margin-top:18px}
+
+/* panggung demo */
+.demo{width:100%;max-width:390px;margin-inline:auto}
+.hp{position:relative;aspect-ratio:10/11;border-radius:28px;overflow:hidden;border:8px solid var(--ungu-tua);background:#d7a183 url(aset/diam.jpg) top/cover}
+.hp video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0}
+.hp video.main{opacity:1}
+.lapis{position:absolute;left:4%;right:4%;bottom:3%;display:grid;gap:7px;color:#fff;font-size:13px;line-height:1.35;pointer-events:none}
+.kotak{background:rgba(43,16,72,.76);border-radius:10px;padding:8px 11px}
+.top3{width:56%}
+.top3 b,.label{color:#ff8a5c;font-size:11.5px;font-weight:800}
+.top3 div{display:flex;justify-content:space-between;font-weight:700}
+.top3 div span:last-child,.meter span:last-child{color:var(--mint);font-variant-numeric:tabular-nums}
+.meter div:first-child{display:flex;justify-content:space-between;font-weight:800;margin-bottom:6px}
+.alur{height:11px;border-radius:9px;background:rgba(255,255,255,.24);overflow:hidden}
+.alur i{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;border-radius:9px;background:linear-gradient(90deg,#ff6b35,#ffc83d);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.sekarang{display:flex;gap:12px;align-items:center;min-height:50px}
+.sekarang strong{display:block;font-size:14px}
+.suara{position:absolute;right:12px;top:12px;min-height:40px;padding:6px 13px;border-radius:20px;background:rgba(28,6,52,.8);color:#fff;font-size:13px;font-weight:700}
+.gift{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:9px}
+.gift button{min-height:88px;padding:9px 4px;border-radius:16px;background:var(--putih);box-shadow:0 5px 0 rgba(43,11,75,.9);font-weight:800;font-size:14px;line-height:1.25;transition:transform .12s,box-shadow .12s}
+.gift button span{display:block;font-size:27px;line-height:1.25}
+.gift button small{display:block;font-weight:500;font-size:12.5px}
+.gift button:active,.gift button[aria-pressed=true]{transform:translateY(4px);box-shadow:0 1px 0 rgba(43,11,75,.9)}
+.gift button[aria-pressed=true]{background:var(--ungu);color:#fff}
+.ajak{text-align:center;font-weight:800;margin-top:9px}
+.demo .kecil{text-align:center;margin-top:14px;font-size:13px}
+
+/* daftar gift */
+.daftar{background:var(--ungu);color:var(--putih)}
+.baris{display:grid;gap:4px 28px;padding:26px 0;border-top:2px solid rgba(255,255,255,.2)}
+.baris:first-child{margin-top:38px}
+.baris h3{color:var(--kuning);font-family:var(--judul);font-weight:400;font-size:24px}
+.baris .siapa{font-weight:700}
+.baris p:last-child{color:#dccbee}
+
+/* panggung */
+.panggung{background:var(--merah-muda)}
+.dua{display:grid;gap:36px;align-items:center}
+.panggung img{border-radius:22px;width:100%;max-width:400px;margin-inline:auto}
+dl{margin-top:30px;display:grid;gap:22px}
+dt{font-weight:800;font-size:20px;line-height:1.3}
+dd{margin:4px 0 0;max-width:50ch}
+
+/* kaset */
+.audio{background:var(--merah);color:#fff}
+.kaset{display:grid;gap:34px;margin-top:36px}
+.kaset h3{margin-bottom:12px}
+.lagu{display:grid;gap:8px;list-style:none;padding:0}
+.lagu button{display:flex;align-items:center;gap:14px;width:100%;min-height:56px;padding:8px 16px;border-radius:12px;background:#b92109;text-align:left;font-weight:700;position:relative;overflow:hidden}
+.lagu button:hover{background:#a51c06}
+.lagu button::before{content:"";flex:0 0 14px;height:16px;background:var(--kuning);clip-path:polygon(0 0,100% 50%,0 100%)}
+.lagu button.putar{background:var(--ungu)}
+.lagu button.putar::before{clip-path:polygon(0 0,35% 0,35% 100%,65% 100%,65% 0,100% 0,100% 100%,0 100%)}
+.lagu small{margin-left:auto;font-weight:500;font-size:13.5px;text-align:right}
+.audio :focus-visible,.daftar :focus-visible,.harga :focus-visible{outline-color:var(--kuning)}
+
+/* aplikasi */
+.aplikasi{background:var(--putih)}
+.aplikasi figure{margin:36px 0 0;overflow-x:auto;border-radius:14px}
+.aplikasi figure img{width:100%;min-width:720px;border-radius:14px}
+.geser{font-size:14px;margin-top:10px}
+.guna{display:grid;gap:26px;margin-top:40px}
+.guna p{margin-top:4px}
+
+/* mulai */
+.langkah{list-style:none;padding:0;counter-reset:n;margin-top:34px;display:grid;gap:22px}
+.langkah li{counter-increment:n;display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start}
+.langkah li::before{content:counter(n);font-family:var(--judul);font-size:44px;line-height:.95;color:var(--merah)}
+
+/* harga */
+.harga{background:var(--ungu);color:var(--putih)}
+.angka{font-family:var(--judul);font-size:min(13.4vw,92px);line-height:1;color:var(--kuning);margin:18px 0 10px}
+.harga ul{padding-left:1.15em;margin:24px 0 32px;display:grid;gap:8px}
+.harga li::marker{color:var(--kuning)}
+.syarat{border:2px solid rgba(255,255,255,.28);border-radius:18px;padding:24px}
+.syarat p{margin-top:10px;color:#e5d8f3}
+.harga .beli{box-shadow:0 6px 0 #8a1705}
+
+/* tanya */
+.tanya{background:var(--putih)}
+details{border-bottom:2px solid rgba(43,11,75,.16)}
+details:first-of-type{margin-top:26px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:18px;padding:18px 0;font-weight:800;font-size:18px;line-height:1.35}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--judul);font-weight:400;color:var(--merah);font-size:24px;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{padding-bottom:20px;max-width:64ch}
+
+footer{background:var(--ungu-tua);color:#cfbde2;font-size:14px;padding-block:40px}
+footer p+p{margin-top:12px}
+footer .wadah{max-width:1120px}
+footer p{max-width:80ch}
+
+.lengket{position:fixed;inset:auto 0 0;z-index:9;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--putih);border-top:3px solid var(--ungu);line-height:1.25;font-size:13px}
+.lengket b{display:block;font-family:var(--judul);font-weight:400;font-size:19px}
+.lengket .beli{min-height:48px;padding:10px 20px;font-size:16px;box-shadow:0 4px 0 #9f1d08}
+
+@media(min-width:860px){
+  body{padding-bottom:0}
+  .lengket{display:none}
+  .pembuka .wadah{grid-template:"judul demo" auto "isi demo" 1fr/1.25fr .75fr;gap:26px 64px}
+  .judul{grid-area:judul;padding-top:5vh}.isi{grid-area:isi}
+  h1{font-size:clamp(46px,4.9vw,66px)}
+  .umbul{height:44px}
+  .merek{font-size:20px;margin-bottom:22px}
+  .demo{grid-area:demo;max-width:330px}
+  .hp{aspect-ratio:9/16;border-radius:34px}
+  .lapis{top:34%;bottom:auto}
+  .baris{grid-template-columns:1fr 1.3fr 1.5fr;align-items:baseline}
+  .dua{grid-template-columns:1fr 1fr;gap:72px}
+  .panggung .dua{grid-template-columns:.8fr 1.2fr}
+  .harga .dua{grid-template-columns:1.3fr 1fr}
+  .angka{font-size:min(6.4vw,88px)}
+  .kaset{grid-template-columns:1fr 1fr;gap:48px}
+  .guna{grid-template-columns:1fr 1fr;gap:32px 56px}
+  .geser{display:none}
+  .langkah{grid-template-columns:1fr 1fr;gap:34px 56px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="umbul" aria-hidden="true"></div>
+
+<main>
+<section class="pembuka">
+  <div class="wadah">
+    <div class="judul">
+      <p class="merek">TikDance AI</p>
+      <h1>Penonton kirim gift, <em>karakter AI langsung joget</em></h1>
+    </div>
+
+    <div class="demo" id="demo">
+      <div class="hp">
+        <video id="v-diam" class="main" src="aset/diam.mp4" poster="aset/diam.jpg" muted loop playsinline autoplay aria-label="Karakter AI berdiri santai menunggu gift"></video>
+        <video id="v-rose" data-src="aset/reaksi.mp4" muted playsinline preload="none" aria-label="Karakter AI menyapa pengirim gift"></video>
+        <video id="v-finger" data-src="aset/joget.mp4" muted playsinline preload="none" aria-label="Karakter AI joget"></video>
+        <video id="v-galaxy" data-src="aset/final.mp4" muted playsinline preload="none" aria-label="Karakter AI joget final"></video>
+        <div class="lapis" aria-hidden="true">
+          <div class="kotak top3"><b>TOP REQUEST</b><div id="papan" style="display:block"></div></div>
+          <div class="kotak meter">
+            <div><span id="m-judul">METERAN HEBOH</span><span id="m-angka">50/500</span></div>
+            <div class="alur"><i id="m-isi"></i></div>
+          </div>
+          <div class="kotak sekarang"><span class="label" id="s-label">MENUNGGU</span><span id="s-isi"><strong>Kirim gift untuk request lagu!</strong></span></div>
+        </div>
+        <button class="suara" id="suara" aria-pressed="false">Nyalakan suara</button>
+      </div>
+      <p class="ajak">Coba kirim gift:</p>
+      <div class="gift">
+        <button data-gift="rose" aria-pressed="false"><span aria-hidden="true">🌹</span>Rose<small>1 koin</small></button>
+        <button data-gift="finger" aria-pressed="false"><span aria-hidden="true">🫰</span>Finger Heart<small>5 koin</small></button>
+        <button data-gift="galaxy" aria-pressed="false"><span aria-hidden="true">🌌</span>Galaxy<small>1.000 koin</small></button>
+      </div>
+      <p class="kecil">Simulasi singkat memakai video asli dari paket. Nama penonton hanya contoh.</p>
+    </div>
+
+    <div class="isi">
+      <p class="pengantar">Aplikasi Windows untuk Live TikTok. Kamu tidak perlu joget dan tidak perlu tampil di kamera. Nama pengirim gift ikut tampil di layar.</p>
+      <p class="harga-atas"><b>Rp<span class="satu">1</span>99.000</b> sekali bayar, pakai selamanya</p>
+      <a class="beli" href="https://lynk.id/arullagi/4welmg62kqkg/checkout">Beli TikDance AI</a>
+      <p class="kecil">Untuk laptop atau komputer Windows 10/11. Tidak bisa dipasang di HP atau Mac.</p>
+    </div>
+  </div>
+</section>
+
+<section class="daftar">
+  <div class="wadah">
+    <h2>13 gift sudah terpasang</h2>
+    <p class="pengantar">Begitu login, setiap gift ini sudah punya videonya. Semuanya bisa kamu ubah, dan gift lain bisa kamu tambahkan.</p>
+    <div>
+      <div class="baris"><h3>Bereaksi</h3><p class="siapa">Rose, TikTok, GG</p><p>Karakter tersenyum dan melambaikan tangan, lalu kembali santai.</p></div>
+      <div class="baris"><h3>Joget</h3><p class="siapa">Finger Heart, Heart, Rosa, Perfume, Doughnut</p><p>Karakter bereaksi, joget, lalu kembali ke tempatnya.</p></div>
+      <div class="baris"><h3>Joget panjang</h3><p class="siapa">Confetti, Hand Hearts, Money Gun, Galaxy, Lion</p><p>Joget paling panjang di paket, untuk gift 100 koin ke atas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="panggung">
+  <div class="wadah dua">
+    <img src="aset/panggung.jpg" width="427" height="760" loading="lazy" alt="Layar live berisi papan Top Request, Meteran Heboh, lagu sekarang, dan lagu berikutnya di atas video karakter">
+    <div>
+      <h2>Penonton jadi punya alasan kirim gift</h2>
+      <p class="pengantar">Panggung Joget tampil di atas video selama kamu live.</p>
+      <dl>
+        <div><dt>Lagu sekarang dan berikutnya</dt><dd>Gift menjadi request lagu. Judul yang kamu isi tampil bersama nama pengirimnya.</dd></div>
+        <div><dt>Meteran Heboh</dt><dd>Terisi dari koin gift. Saat penuh, joget final diputar duluan. Targetnya kamu yang tentukan.</dd></div>
+        <div><dt>Papan Top Request</dt><dd>Tiga pengirim teratas terlihat oleh semua penonton.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="audio">
+  <div class="wadah">
+    <h2>Dengarkan audio bawaannya</h2>
+    <p class="pengantar">Satu musik dan empat efek suara langsung terpasang. Sisanya tinggal dipilih, atau pakai musikmu sendiri.</p>
+    <div class="kaset">
+      <div><h3>6 musik latar</h3><ul class="lagu">
+        <li><button data-audio="musik-1">DJ Goyang<small>terpasang</small></button></li>
+        <li><button data-audio="musik-2">Koplo Ceria</button></li>
+        <li><button data-audio="musik-3">Pop Ceria</button></li>
+        <li><button data-audio="musik-4">EDM Pesta</button></li>
+        <li><button data-audio="musik-5">Funk Disko</button></li>
+        <li><button data-audio="musik-6">Santai Lo-Fi</button></li>
+      </ul></div>
+      <div><h3>6 efek suara gift</h3><ul class="lagu">
+        <li><button data-audio="efek-1">Koin<small>gift kecil</small></button></li>
+        <li><button data-audio="efek-3">Kilau<small>gift sedang</small></button></li>
+        <li><button data-audio="efek-5">Fanfare<small>gift besar</small></button></li>
+        <li><button data-audio="efek-6">Ledakan Confetti<small>gift terbesar</small></button></li>
+        <li><button data-audio="efek-2">Pop Lucu</button></li>
+        <li><button data-audio="efek-4">Naik Level</button></li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="aplikasi">
+  <div class="wadah">
+    <h2>Semua diatur dari satu layar</h2>
+    <p class="pengantar">Ini tampilan asli aplikasinya. Kiri untuk pengaturan, kanan untuk layar yang dilihat penonton.</p>
+    <figure tabindex="0" aria-label="Gambar tampilan aplikasi, bisa digeser"><img src="aset/app.jpg" width="1100" height="619" loading="lazy" alt="Tampilan aplikasi TikDance: koneksi TikTok, daftar gift, pengaturan Panggung Joget, dan video karakter"></figure>
+    <p class="geser">Geser gambar untuk melihat semuanya.</p>
+    <div class="guna">
+      <div><h3>Live dari HP</h3><p>Buka Mode Live layar penuh di monitor, lalu arahkan kamera HP ke layar.</p></div>
+      <div><h3>Live dari komputer</h3><p>Tangkap jendela videonya dengan OBS atau TikTok LIVE Studio.</p></div>
+      <div><h3>Pakai karaktermu sendiri</h3><p>24 video bawaan bisa diganti dengan video buatanmu, per gift.</p></div>
+      <div><h3>Suara yang menyebut nama</h3><p>Aplikasi berterima kasih ke pengirim gift dan bisa menyapa penonton baru.</p></div>
+      <div><h3>Coba sebelum live</h3><p>Klik simulasi pada gift untuk melihat hasilnya tanpa menunggu penonton.</p></div>
+      <div><h3>Bahasa Indonesia dan Inggris</h3><p>Ganti bahasa lewat satu tombol di bagian atas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wadah">
+    <h2>Dari beli sampai live</h2>
+    <ol class="langkah">
+      <li><div><h3>Beli dengan email aktif</h3><p>Email ini yang dipakai untuk login. Tanpa kode lisensi.</p></div></li>
+      <li><div><h3>Unduh dan extract ZIP</h3><p>Tautannya diberikan setelah pembayaran. Ukurannya sekitar 750 MB.</p></div></li>
+      <li><div><h3>Buka aplikasi dan login</h3><p>Jalankan TikDanceLivePerformer.exe. Video, gift, dan audio sudah terpasang.</p></div></li>
+      <li><div><h3>Mulai Live, lalu klik Hubungkan</h3><p>Isi username TikTok kamu. Gift yang masuk langsung terbaca.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="harga" id="harga">
+  <div class="wadah dua">
+    <div>
+      <h2>Bayar sekali, tanpa langganan</h2>
+      <p class="angka">Rp<span class="satu">1</span>99.000</p>
+      <ul>
+        <li>Pakai selamanya di maksimal 2 komputer</li>
+        <li>24 video karakter, 6 musik latar, 6 efek suara</li>
+        <li>13 gift sudah terpasang</li>
+        <li>Update gratis</li>
+      </ul>
+      <a class="beli" href="https://lynk.id/arullagi/4welmg62kqkg/checkout">Beli TikDance AI</a>
+    </div>
+    <div class="syarat">
+      <h3>Cek dulu sebelum beli</h3>
+      <p>Kamu perlu laptop atau komputer Windows 10/11 64-bit dan internet.</p>
+      <p>Akun TikTok kamu harus sudah bisa Live.</p>
+      <p>TikDance membuat live lebih interaktif, tapi tidak menjamin jumlah gift.</p>
+    </div>
+  </div>
+</section>
+
+<section class="tanya">
+  <div class="wadah">
+    <h2>Yang sering ditanyakan</h2>
+    <details><summary>Apakah ini langganan?</summary><p>Tidak. Kamu bayar Rp199.000 satu kali dan memakainya selamanya, termasuk update.</p></details>
+    <details><summary>Apakah harus bisa coding atau edit video?</summary><p>Tidak. Video, gift, dan audio sudah terpasang. Kamu tinggal login dan menghubungkan akun TikTok.</p></details>
+    <details><summary>Bisa dipakai di HP?</summary><p>Aplikasinya tidak bisa dipasang di HP. Kamu tetap bisa live dengan HP yang diarahkan ke monitor.</p></details>
+    <details><summary>Bisa dipakai di berapa komputer?</summary><p>Maksimal 2 komputer. Kalau kamu login di komputer ke-3, komputer yang paling lama akan keluar.</p></details>
+    <details><summary>Apakah aman untuk akun TikTok?</summary><p>TikDance hanya meminta username, bukan kata sandi TikTok. Aturan TikTok tetap berlaku untuk isi live kamu, termasuk soal label konten AI, dan risiko pembatasan akun ditanggung pengguna.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wadah">
+    <p>TikDance bukan aplikasi resmi TikTok. Bila TikTok mengubah sistemnya, fitur bisa terganggu sampai update dirilis.</p>
+    <p>Lisensi untuk 1 email dan maksimal 2 komputer, tidak untuk dijual ulang. Karakter di halaman ini dibuat dengan AI.</p>
+    <p>© 2026 arul.cg</p>
+  </div>
+</footer>
+
+<div class="lengket"><span><b>Rp<span class="satu">1</span>99.000</b>sekali bayar</span><a class="beli" href="https://lynk.id/arullagi/4welmg62kqkg/checkout">Beli sekarang</a></div>
+
+<script>
+const $ = id => document.getElementById(id);
+document.querySelector('.umbul').innerHTML = '<i></i>'.repeat(Math.ceil(screen.width / 44) + 4);
+
+// Teruskan utm/fbclid dari iklan ke halaman checkout.
+if (location.search) document.querySelectorAll('a.beli').forEach(a => a.href += location.search);
+
+const GIFT = {
+  rose:   {nama: 'Rose', koin: 1, aksi: 'Reaksi'},
+  finger: {nama: 'Finger Heart', koin: 5, aksi: 'Joget'},
+  galaxy: {nama: 'Galaxy', koin: 1000, aksi: 'Joget final'},
+};
+const TARGET = 500;
+const skor = {'@ani.dance': 30, '@budi_s': 20, '@kamu': 0};
+let koin = 50, bersuara = false, disentuh = false;
+const diam = $('v-diam'), pemutar = new Audio();
+
+function gambarPapan() {
+  $('papan').innerHTML = Object.entries(skor).sort((a, b) => b[1] - a[1])
+    .map(([n, k], i) => `<div><span>${i + 1}. ${n}</span><span>${k}</span></div>`).join('');
+}
+function gambarMeter() {
+  const penuh = koin >= TARGET;
+  $('m-judul').textContent = penuh ? 'PENUH! JOGET FINAL' : 'METERAN HEBOH';
+  $('m-angka').textContent = penuh ? '' : `${koin}/${TARGET}`;
+  $('m-isi').style.transform = `scaleX(${Math.min(koin / TARGET, 1)})`;
+}
+function tampilkan(v) {
+  document.querySelectorAll('.hp video').forEach(x => {
+    x.classList.toggle('main', x === v);
+    if (x !== v && x !== diam) x.pause();
+  });
+}
+function muat(v) { if (!v.src) { v.src = v.dataset.src; v.preload = 'auto'; } }
+function santai() {
+  if (koin >= TARGET) { koin = 0; gambarMeter(); }
+  diam.play().catch(() => {});
+  tampilkan(diam);
+  document.querySelectorAll('.gift button').forEach(b => b.setAttribute('aria-pressed', 'false'));
+  $('s-label').textContent = 'MENUNGGU';
+  $('s-isi').innerHTML = '<strong>Kirim gift untuk request lagu!</strong>';
+}
+function kirim(kunci, dari) {
+  const g = GIFT[kunci], v = $('v-' + kunci);
+  if (koin >= TARGET) koin = 0;
+  koin += g.koin;
+  skor[dari] += g.koin;
+  gambarPapan(); gambarMeter();
+  document.querySelectorAll('.gift button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.gift === kunci)));
+  $('s-label').textContent = 'SEKARANG';
+  $('s-isi').innerHTML = `<strong>${g.aksi}: ${g.nama}</strong>${dari}`;
+  muat(v);
+  v.muted = !bersuara;
+  v.currentTime = 0;
+  v.onended = santai;
+  v.onerror = santai;
+  v.onplaying = () => tampilkan(v);
+  v.play().catch(e => { if (e.name !== 'AbortError') santai(); });
+}
+document.querySelectorAll('.gift button').forEach(b => b.onclick = () => {
+  disentuh = true;
+  hentikanAudio();
+  kirim(b.dataset.gift, '@kamu');
+});
+$('suara').onclick = () => {
+  bersuara = !bersuara;
+  if (bersuara) hentikanAudio();
+  document.querySelectorAll('.hp video').forEach(v => { if (v !== diam) v.muted = !bersuara; });
+  $('suara').textContent = bersuara ? 'Matikan suara' : 'Nyalakan suara';
+  $('suara').setAttribute('aria-pressed', String(bersuara));
+};
+
+let tombolAktif = null;
+function hentikanAudio() {
+  pemutar.pause();
+  if (tombolAktif) tombolAktif.classList.remove('putar');
+  tombolAktif = null;
+}
+pemutar.onended = pemutar.onerror = hentikanAudio;
+document.querySelectorAll('[data-audio]').forEach(b => b.onclick = () => {
+  const sama = tombolAktif === b;
+  hentikanAudio();
+  if (sama) return;
+  if (bersuara) $('suara').click();
+  tombolAktif = b;
+  b.classList.add('putar');
+  pemutar.src = `aset/${b.dataset.audio}.mp3`;
+  pemutar.play().catch(e => { if (e.name !== 'AbortError') hentikanAudio(); });
+});
+
+gambarPapan(); gambarMeter();
+addEventListener('load', () => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { diam.pause(); return; }
+  setTimeout(() => { if (!disentuh) kirim('finger', '@ani.dance'); }, 2500);
+});
+</script>
+</body>
+</html>
