@@ -1,0 +1,350 @@
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VO Studio: voice over AI, bayar sekali, generate tanpa batas</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap");
+body{margin:0;background:#0b0716}
+.vo{--malam:#0b0716;--ungu:#1a0f33;--anggur:#3a0f3c;--pink:#ff3d8b;--pink2:#ff7ab0;--kuning:#ffd400;--hijau:#35e08a;--merah:#ff5a5a;--kabut:#c9bfdc;--redup:#9a8fb3;--garis:rgba(255,255,255,.14);font:400 16.5px/1.6 Poppins,"Segoe UI",sans-serif;color:#fff;background:var(--malam);text-align:left;overflow:hidden;-webkit-text-size-adjust:100%}
+.vo *{box-sizing:border-box}
+.vo h1,.vo h2,.vo h3,.vo p,.vo ul,.vo ol,.vo figure,.vo blockquote{margin:0;padding:0;border:0}
+.vo ul,.vo ol{list-style:none}
+.vo img,.vo video{display:block;width:100%;height:auto}
+.vo h1,.vo h2{font-weight:900;letter-spacing:-.025em;text-wrap:balance;color:#fff}
+.vo h1{font-size:clamp(44px,13.4vw,64px);line-height:.98}
+.vo h2{font-size:clamp(31px,9vw,44px);line-height:1.06}
+.vo h3{font-size:19px;line-height:1.25;font-weight:800;color:#fff}
+.vo em{font-style:normal;color:var(--kuning)}
+.vo b,.vo strong{font-weight:700;color:#fff}
+.vo section{padding:60px 20px;position:relative}
+.vo .isi{max-width:520px;margin:0 auto;position:relative}
+.vo .ket{font-size:17px;line-height:1.55;color:var(--kabut);margin-top:14px}
+.vo .cip{display:inline-block;background:var(--pink);color:#fff;font-weight:800;font-size:13px;line-height:1;padding:8px 13px;border-radius:99px;letter-spacing:.01em;margin-bottom:16px}
+.vo .cip.k{background:var(--kuning);color:#1b1030}
+.vo .beli{display:block;text-align:center;background:var(--kuning);color:#1b1030;font-weight:900;font-size:20px;line-height:1.15;padding:19px 18px 17px;border-radius:18px;text-decoration:none;box-shadow:0 6px 0 #b08f00,0 18px 44px rgba(255,212,0,.28)}
+.vo .beli span{display:block;font-weight:600;font-size:14px;margin-top:5px;opacity:.82}
+.vo .beli:active{transform:translateY(4px);box-shadow:0 2px 0 #b08f00}
+.vo a:focus-visible,.vo button:focus-visible,.vo summary:focus-visible{outline:3px solid var(--kuning);outline-offset:3px}
+.vo .bawah{font-size:14px;line-height:1.45;color:var(--redup);text-align:center;margin-top:16px}
+.vo .ajak{margin-top:30px}
+.vo .gel{display:flex;align-items:center;gap:3px;height:44px}
+.vo .gel i{flex:1;min-width:2px;border-radius:9px;background:var(--pink);height:calc(var(--t)*1%);opacity:.9}
+.vo .main .gel i{animation:vo-gel .7s calc(var(--n)*-.11s) ease-in-out infinite alternate}
+@keyframes vo-gel{to{height:calc((100 - var(--t))*.7% + 14%)}}
+
+.vo .buka{padding:26px 20px 56px;background:radial-gradient(120% 60% at 50% 38%,#6a1356 0,rgba(106,19,86,0) 62%),linear-gradient(180deg,#160a2b,var(--malam))}
+.vo .merek{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px;font-weight:900;font-size:21px}
+.vo .merek b{color:var(--pink);font-weight:900}
+.vo .merek small{font-weight:700;font-size:12px;color:var(--kabut);border:1px solid var(--garis);padding:6px 10px;border-radius:99px}
+.vo .buka h1 em{display:block;font-size:1.12em;color:var(--kuning)}
+.vo .buka .lead{font-size:18px;line-height:1.5;color:#e9e2f5;margin:18px 0 0}
+.vo .hp{position:relative;width:min(74%,290px);margin:30px auto 0;border-radius:34px;padding:8px;background:#05030b;box-shadow:0 0 0 2px rgba(255,255,255,.2),0 30px 80px rgba(255,61,139,.34)}
+.vo .hp video{border-radius:27px;aspect-ratio:9/16;object-fit:cover;background:#12081f}
+.vo .putar{position:absolute;inset:8px;border:0;border-radius:27px;background:linear-gradient(180deg,rgba(11,7,22,0) 45%,rgba(11,7,22,.82));cursor:pointer;display:none;align-items:flex-end;justify-content:center;padding:0 0 22px;font:800 15px/1 Poppins,sans-serif;color:#fff}
+.vo .putar::before{content:"";position:absolute;left:50%;top:50%;width:78px;height:78px;margin:-39px 0 0 -39px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 10px rgba(255,61,139,.28)}
+.vo .putar::after{content:"";position:absolute;left:50%;top:50%;margin:-15px 0 0 -9px;border:15px solid transparent;border-left:24px solid #fff;border-right:0}
+.vo.js .putar{display:flex}
+.vo .hp.jalan .putar{display:none}
+.vo .hp.kecil .putar::before,.vo .hp.kecil .putar::after{top:69%}
+.vo .tanda{text-align:center;font-size:14px;font-weight:600;color:var(--pink2);margin-top:16px}
+.vo .tiga{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:26px;text-align:center}
+.vo .tiga li{background:rgba(255,255,255,.07);border:1px solid var(--garis);border-radius:16px;padding:13px 4px 11px;font-size:12.5px;line-height:1.25;color:var(--kabut)}
+.vo .tiga b{display:block;font-weight:900;font-size:27px;line-height:1;color:var(--kuning);margin-bottom:5px}
+
+.vo .mentok{background:linear-gradient(180deg,var(--malam),#1c0d30)}
+.vo .susah{display:grid;gap:14px;margin-top:28px}
+.vo .susah li{position:relative;background:rgba(255,255,255,.06);border:2px solid var(--garis);border-radius:22px;padding:20px 20px 19px}
+.vo .susah p{color:var(--kabut);font-size:15.5px;margin-top:5px;max-width:27ch}
+.vo .susah .stp{position:absolute;right:14px;top:16px;font-weight:900;font-size:17px;line-height:1;color:#fff;background:var(--merah);padding:8px 11px;border-radius:9px;transform:rotate(7deg);box-shadow:0 8px 20px rgba(255,90,90,.35)}
+.vo .jawab{margin-top:26px;font-weight:800;font-size:22px;line-height:1.25}
+
+.vo .dengar{background:#fff;color:#1b1030}
+.vo .dengar h2{color:#1b1030}
+.vo .dengar em{color:var(--pink)}
+.vo .dengar .ket{color:#5b5270}
+.vo .kartu{margin-top:26px;background:#150b2b;color:#fff;border-radius:26px;padding:22px 16px 18px;box-shadow:0 22px 50px rgba(27,16,48,.3)}
+.vo .kartu h3{font-size:21px}
+.vo .kartu .naskah{font-size:14.5px;line-height:1.5;color:var(--kabut);margin-top:8px;padding-left:12px;border-left:3px solid var(--pink)}
+.vo .kartu .naskah b{color:var(--pink2)}
+.vo .pm{margin-top:12px;background:rgba(255,255,255,.07);border:1.5px solid var(--garis);border-radius:18px;padding:12px}
+.vo .pm.main{border-color:var(--pink);background:rgba(255,61,139,.13)}
+.vo .pm audio{width:100%;height:40px;margin-top:8px}
+.vo.js .pm audio{display:none}
+.vo .pm .baris{display:none;align-items:center;gap:12px}
+.vo.js .pm .baris{display:flex}
+.vo .pm button{flex:none;width:54px;height:54px;border-radius:50%;border:0;background:var(--pink);cursor:pointer;position:relative;box-shadow:0 8px 22px rgba(255,61,139,.45)}
+.vo .pm button::before{content:"";position:absolute;left:50%;top:50%;margin:-11px 0 0 -6px;border:11px solid transparent;border-left:18px solid #fff;border-right:0}
+.vo .pm.main button::before{margin:-10px 0 0 -9px;border:0;width:6px;height:20px;border-left:6px solid #fff;border-right:6px solid #fff;box-sizing:content-box}
+.vo .pm .nama{font-weight:800;font-size:16px;line-height:1.2}
+.vo .pm .nama span{display:block;font-weight:500;font-size:13px;color:var(--kabut);margin-top:2px}
+.vo .pm .gel{flex:1;height:34px;margin-left:4px;max-width:96px}
+.vo .srt{margin-top:12px;background:#07040f;border:1.5px solid var(--pink);border-radius:14px;padding:12px 14px;font:500 12.5px/1.55 Consolas,"Courier New",monospace;color:#e9e2f5;white-space:pre-line}
+.vo .srt b{font-family:Poppins,sans-serif;color:var(--pink);font-weight:800;display:block;margin-bottom:4px}
+.vo .asli{font-size:13.5px;color:#5b5270;margin-top:18px;text-align:center}
+
+.vo .sejam{background:radial-gradient(110% 46% at 50% 0,#5a124e 0,rgba(90,18,78,0) 70%),var(--malam);text-align:center}
+.vo .sejam .isi{text-align:center}
+.vo .durasi{font-weight:900;font-size:clamp(72px,24vw,132px);line-height:.9;letter-spacing:-.04em;color:var(--kuning);margin:6px 0 6px;font-variant-numeric:tabular-nums;text-shadow:0 14px 50px rgba(255,212,0,.3)}
+.vo .sejam .ket{margin-left:auto;margin-right:auto;max-width:32ch}
+.vo .film{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:28px -8px 0}
+.vo .film figure{position:relative;border-radius:12px;overflow:hidden;background:var(--ungu);aspect-ratio:16/9}
+.vo .film video{height:100%;object-fit:cover}
+.vo .film figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px 8px 6px;background:linear-gradient(transparent,rgba(5,3,11,.9));font-size:11.5px;font-weight:700;display:flex;align-items:center;gap:6px;font-variant-numeric:tabular-nums}
+.vo .film figcaption::before{content:"";flex:1;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--pink) var(--p),rgba(255,255,255,.3) var(--p))}
+.vo .strip{display:flex;gap:10px;overflow-x:auto;margin:14px -20px 0;padding:4px 20px 12px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.vo .strip figure{flex:none;width:38%;max-width:170px;border-radius:16px;overflow:hidden;scroll-snap-align:center;background:var(--ungu);aspect-ratio:9/16;box-shadow:0 0 0 2px rgba(255,255,255,.16)}
+.vo .strip video{height:100%;object-fit:cover}
+.vo .subjudul{font-weight:800;font-size:19px;line-height:1.25;margin-top:44px}
+.vo .geser{font-size:13px;color:var(--redup);margin-top:2px}
+.vo .hp.kecil{margin-top:34px;box-shadow:0 0 0 2px rgba(255,255,255,.2),0 30px 80px rgba(255,212,0,.2)}
+
+.vo .guna{background:linear-gradient(180deg,#1c0d30,var(--malam))}
+.vo .fitur{display:grid;gap:40px;margin-top:34px}
+.vo .fitur .angka{font-weight:900;font-size:15px;color:var(--pink2)}
+.vo .fitur h3{font-size:25px;line-height:1.14;font-weight:900;margin-top:3px;letter-spacing:-.015em}
+.vo .fitur p{color:var(--kabut);margin-top:8px}
+.vo .layar{margin-top:16px;border-radius:16px;overflow:hidden;box-shadow:0 0 0 2px rgba(255,255,255,.18),0 24px 56px rgba(0,0,0,.5);background:#fff}
+.vo .layar.sempit{max-width:290px;margin-left:auto;margin-right:auto}
+.vo .emosi{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.vo .emosi span{font-size:13px;font-weight:700;border:1.5px solid var(--pink);color:var(--pink2);padding:5px 11px;border-radius:99px}
+.vo .lagi{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:40px}
+.vo .lagi li{background:rgba(255,255,255,.07);border:1px solid var(--garis);border-radius:18px;padding:16px 14px;font-size:13.5px;line-height:1.4;color:var(--kabut)}
+.vo .lagi b{display:block;font-size:16.5px;line-height:1.2;font-weight:800;margin-bottom:5px}
+
+.vo .banding{background:var(--kuning);color:#1b1030}
+.vo .banding h2{color:#1b1030}
+.vo .banding .ket{color:#4d3f12}
+.vo .duel{margin-top:26px;display:grid;gap:12px}
+.vo .duel li{display:grid;grid-template-columns:1fr 1fr;border-radius:18px;overflow:hidden;box-shadow:0 10px 26px rgba(27,16,48,.18)}
+.vo .duel div{padding:14px 13px 13px;font-size:14.5px;line-height:1.35}
+.vo .duel small{display:block;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-bottom:5px;opacity:.75}
+.vo .duel .lama{background:#fff6c4;color:#7a6a2c}
+.vo .duel .lama small{color:#c0392b;opacity:1}
+.vo .duel .lama small::before{content:"\2715\00a0"}
+.vo .duel .baru small::before{content:"\2713\00a0"}
+.vo .duel .baru{background:#1b1030;color:#fff;font-weight:700}
+.vo .duel .baru small{color:var(--pink2);opacity:1}
+.vo .kepala{display:grid;grid-template-columns:1fr 1fr;margin-top:26px;font-weight:900;font-size:15px;line-height:1.2}
+.vo .kepala span{padding:0 13px}
+.vo .kepala + .duel{margin-top:10px}
+
+.vo .dapat{background:var(--malam)}
+.vo .paket{margin-top:24px;display:grid;gap:0;border:2px solid var(--garis);border-radius:24px;overflow:hidden;background:rgba(255,255,255,.05)}
+.vo .paket li{display:grid;grid-template-columns:34px 1fr;gap:6px;padding:14px 16px;border-top:1px solid var(--garis);font-size:15.5px;line-height:1.35;color:var(--kabut)}
+.vo .paket li:first-child{border-top:0}
+.vo .paket li::before{content:"";width:24px;height:24px;border-radius:50%;margin-top:1px;background:var(--hijau) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%230b0716' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.vo .paket b{display:block;font-size:16.5px;color:#fff}
+
+.vo .cara{background:#fff;color:#1b1030}
+.vo .cara h2{color:#1b1030}
+.vo .cara em{color:var(--pink)}
+.vo .langkah{counter-reset:l;margin-top:30px;display:grid;gap:34px}
+.vo .langkah li{counter-increment:l}
+.vo .langkah h3{color:#1b1030;font-size:22px;font-weight:900;display:flex;align-items:center;gap:12px}
+.vo .langkah h3::before{content:counter(l);flex:none;width:44px;height:44px;border-radius:50%;background:var(--pink);color:#fff;font-size:24px;display:grid;place-items:center;box-shadow:0 8px 20px rgba(255,61,139,.4)}
+.vo .langkah p{color:#5b5270;margin-top:8px}
+.vo .cara .layar{box-shadow:0 0 0 2px #e6dff2,0 20px 44px rgba(27,16,48,.2)}
+
+.vo .bayar{background:radial-gradient(100% 50% at 50% 100%,#6a1356 0,rgba(106,19,86,0) 70%),var(--malam);text-align:center}
+.vo .label{margin-top:26px;background:linear-gradient(160deg,#2a1450,#3a0f3c);border:2px solid var(--pink);border-radius:30px;padding:28px 18px 22px;box-shadow:0 30px 80px rgba(255,61,139,.26)}
+.vo .coret{font-size:19px;font-weight:600;color:var(--redup);text-decoration:line-through;text-decoration-thickness:2px}
+.vo .harga{font-weight:900;font-size:clamp(64px,20vw,92px);line-height:.95;letter-spacing:-.04em;color:var(--kuning);margin:2px 0 8px}
+.vo .harga small{font-size:.36em;font-weight:800;letter-spacing:0;vertical-align:.95em;margin-right:4px}
+.vo .sekali{font-weight:800;font-size:19px;line-height:1.3}
+.vo .label ul{margin:18px 0 22px;display:grid;gap:7px;font-size:14.5px;color:var(--kabut)}
+.vo .label ul b{color:var(--hijau)}
+
+.vo .tanya{background:var(--ungu)}
+.vo .tanya details{border-top:1px solid var(--garis)}
+.vo .tanya details:last-of-type{border-bottom:1px solid var(--garis)}
+.vo .tanya .daftar{margin-top:22px}
+.vo .tanya summary{cursor:pointer;list-style:none;font-weight:700;font-size:16.5px;line-height:1.35;padding:17px 34px 17px 0;position:relative}
+.vo .tanya summary::-webkit-details-marker{display:none}
+.vo .tanya summary::after{content:"+";position:absolute;right:2px;top:11px;font-size:27px;font-weight:500;color:var(--pink)}
+.vo .tanya details[open] summary::after{content:"\2212"}
+.vo .tanya details p{color:var(--kabut);font-size:15.5px;padding:0 0 18px}
+.vo .catatan{font-size:12.5px;line-height:1.55;color:var(--redup);margin-top:22px}
+
+.vo .tutup{background:linear-gradient(180deg,var(--ungu),#4a1046);text-align:center;padding-bottom:70px}
+.vo .tutup .gel{height:60px;max-width:300px;margin:0 auto 22px}
+.vo .tutup .ket{margin:14px auto 0;max-width:30ch}
+.vo .kaki{font-size:12px;color:var(--redup);margin-top:34px}
+
+@media (min-width:720px){
+.vo section{padding:84px 24px}
+.vo .buka{padding-top:34px}
+}
+@media (prefers-reduced-motion:reduce){.vo .main .gel i{animation:none}}
+</style>
+<div class="vo" id="vo">
+
+<section class="buka"><div class="isi">
+  <div class="merek"><span>VO <b>Studio</b></span><small>Voice over AI</small></div>
+  <h1>Videonya jadi.<em>Suaranya?</em></h1>
+  <p class="lead">Ketik naskah, pilih 1 dari 30 suara, atur emosinya. Hitungan detik, voice over-nya jadi. <b>Generate tanpa batas, bayar sekali.</b></p>
+  <div class="hp"><video controls playsinline preload="none" poster="https://arulbarker.github.io/panduan/aset/vo-studio/iklan-suaranya.jpg" src="https://arulbarker.github.io/panduan/aset/vo-studio/iklan-suaranya.mp4"></video><button class="putar" type="button" aria-label="Putar video dengan suara">Putar, nyalakan suaramu</button></div>
+  <p class="tanda">Narator di video ini? Dibuat di VO Studio.</p>
+  <ul class="tiga"><li><b>30</b>pilihan suara</li><li><b>10</b>emosi</li><li><b>&infin;</b>generate tanpa batas</li></ul>
+  <div class="ajak"><a class="beli" href="https://lynk.id/arullagi/r78npkp3vl0z/checkout">Ambil VO Studio, Rp99.000<span>Bayar sekali, generate tanpa batas</span></a><p class="bawah">Tanpa langganan. Tanpa API key. Login pakai email.</p></div>
+</div></section>
+
+<section class="mentok"><div class="isi">
+  <span class="cip">Jujur saja</span>
+  <h2>Bikin videonya gampang. <em>Mentoknya di suara.</em></h2>
+  <ul class="susah">
+    <li><h3>Rekam suara sendiri</h3><p>Sepuluh kali ulang, tetap tidak pede dengar hasilnya.</p><span class="stp">MALU</span></li>
+    <li><h3>Pakai suara robot</h3><p>Datar. Penonton langsung tahu, lalu geser.</p><span class="stp">KAKU</span></li>
+    <li><h3>Aplikasi langganan</h3><p>Tagihan tiap bulan. Kuota habis pas lagi revisi naskah.</p><span class="stp">HABIS</span></li>
+  </ul>
+  <p class="jawab">VO Studio menyelesaikan tiga-tiganya. <em>Buktinya bisa kamu dengar.</em></p>
+</div></section>
+
+<section class="dengar"><div class="isi">
+  <span class="cip">Tekan tombol putar</span>
+  <h2>Jangan percaya tulisan. <em>Dengar sendiri.</em></h2>
+  <p class="ket">Semua contoh di bawah adalah keluaran asli VO Studio.</p>
+
+  <div class="kartu">
+    <h3>Satu naskah, tiga gaya</h3>
+    <p class="naskah">&ldquo;Kopi Senja buka cabang baru! &hellip; Ayo mampir, cuma sampai hari Minggu!&rdquo;<br><b>Naskahnya sama persis. Yang diganti hanya arahan gayanya.</b></p>
+    <div class="pm"><div class="baris"><button type="button" aria-label="Putar contoh: Tanpa arahan"></button><div class="nama">Tanpa arahan<span>suara bawaan, 9 detik</span></div><div class="gel" aria-hidden="true"><i style="--t:39;--n:0"></i><i style="--t:94;--n:1"></i><i style="--t:30;--n:2"></i><i style="--t:54;--n:3"></i><i style="--t:37;--n:4"></i><i style="--t:85;--n:5"></i><i style="--t:79;--n:6"></i><i style="--t:82;--n:0"></i><i style="--t:70;--n:1"></i><i style="--t:48;--n:2"></i><i style="--t:34;--n:3"></i><i style="--t:84;--n:4"></i><i style="--t:25;--n:5"></i><i style="--t:71;--n:6"></i></div></div><audio controls preload="none" src="https://arulbarker.github.io/panduan/aset/vo-studio/suara-polos.mp3"></audio></div><div class="pm"><div class="baris"><button type="button" aria-label="Putar contoh: Gaya iklan bersemangat"></button><div class="nama">Gaya iklan bersemangat<span>arahan Director, 8 detik</span></div><div class="gel" aria-hidden="true"><i style="--t:29;--n:0"></i><i style="--t:33;--n:1"></i><i style="--t:32;--n:2"></i><i style="--t:68;--n:3"></i><i style="--t:43;--n:4"></i><i style="--t:61;--n:5"></i><i style="--t:54;--n:6"></i><i style="--t:99;--n:0"></i><i style="--t:49;--n:1"></i><i style="--t:99;--n:2"></i><i style="--t:26;--n:3"></i><i style="--t:96;--n:4"></i><i style="--t:42;--n:5"></i><i style="--t:77;--n:6"></i></div></div><audio controls preload="none" src="https://arulbarker.github.io/panduan/aset/vo-studio/suara-iklan.mp3"></audio></div><div class="pm"><div class="baris"><button type="button" aria-label="Putar contoh: Gaya pembaca berita"></button><div class="nama">Gaya pembaca berita<span>arahan Director, 10 detik</span></div><div class="gel" aria-hidden="true"><i style="--t:52;--n:0"></i><i style="--t:97;--n:1"></i><i style="--t:91;--n:2"></i><i style="--t:38;--n:3"></i><i style="--t:69;--n:4"></i><i style="--t:99;--n:5"></i><i style="--t:82;--n:6"></i><i style="--t:96;--n:0"></i><i style="--t:30;--n:1"></i><i style="--t:99;--n:2"></i><i style="--t:23;--n:3"></i><i style="--t:82;--n:4"></i><i style="--t:55;--n:5"></i><i style="--t:92;--n:6"></i></div></div><audio controls preload="none" src="https://arulbarker.github.io/panduan/aset/vo-studio/suara-berita.mp3"></audio></div>
+  </div>
+
+  <div class="kartu">
+    <h3>Podcast dua pembicara</h3>
+    <p class="naskah"><b>Rina:</b> Halo semuanya, selamat datang di podcast Cuan Rumahan!<br><b>Bayu:</b> Hari ini kita bahas cara mulai jualan online buat pemula.</p>
+    <div class="pm"><div class="baris"><button type="button" aria-label="Putar contoh: Rina dan Bayu"></button><div class="nama">Rina dan Bayu<span>dua suara, satu audio, 18 detik</span></div><div class="gel" aria-hidden="true"><i style="--t:52;--n:0"></i><i style="--t:60;--n:1"></i><i style="--t:35;--n:2"></i><i style="--t:72;--n:3"></i><i style="--t:83;--n:4"></i><i style="--t:41;--n:5"></i><i style="--t:33;--n:6"></i><i style="--t:30;--n:0"></i><i style="--t:24;--n:1"></i><i style="--t:73;--n:2"></i><i style="--t:92;--n:3"></i><i style="--t:59;--n:4"></i><i style="--t:29;--n:5"></i><i style="--t:50;--n:6"></i></div></div><audio controls preload="none" src="https://arulbarker.github.io/panduan/aset/vo-studio/suara-podcast.mp3"></audio></div>
+  </div>
+
+  <div class="kartu">
+    <h3>Narasi tips, subtitle ikut jadi</h3>
+    <div class="pm"><div class="baris"><button type="button" aria-label="Putar contoh: Tiga tips foto produk"></button><div class="nama">Tiga tips foto produk<span>gaya santai, 13 detik</span></div><div class="gel" aria-hidden="true"><i style="--t:54;--n:0"></i><i style="--t:67;--n:1"></i><i style="--t:89;--n:2"></i><i style="--t:25;--n:3"></i><i style="--t:81;--n:4"></i><i style="--t:53;--n:5"></i><i style="--t:28;--n:6"></i><i style="--t:42;--n:0"></i><i style="--t:36;--n:1"></i><i style="--t:69;--n:2"></i><i style="--t:82;--n:3"></i><i style="--t:53;--n:4"></i><i style="--t:70;--n:5"></i><i style="--t:91;--n:6"></i></div></div><audio controls preload="none" src="https://arulbarker.github.io/panduan/aset/vo-studio/suara-tips.mp3"></audio></div>
+    <div class="srt"><b>subtitle.srt</b>1
+00:00:00,000 --> 00:00:02,471
+Tiga tips foto produk pakai ponsel.
+
+2
+00:00:02,471 --> 00:00:04,942
+Pertama, pakai cahaya dari jendela.</div>
+  </div>
+  <p class="asli">Bayangkan naskah videomu yang dibacakan seperti ini.</p>
+  <div class="ajak"><a class="beli" href="https://lynk.id/arullagi/r78npkp3vl0z/checkout">Mau suara seperti ini<span>Rp99.000 sekali bayar</span></a></div>
+</div></section>
+
+<section class="sejam"><div class="isi">
+  <span class="cip k">Bukti paling berat</span>
+  <h2>Film animasi satu jam. Narasinya dari sini.</h2>
+  <p class="durasi">1:04:02</p>
+  <p class="ket">Durasi satu film animasi di channel YouTube kami. <b>Semua narasi ceritanya dibuat di VO Studio</b>, tanpa kuota karakter.</p>
+  <div class="film"><figure><video muted loop playsinline preload="none" poster="https://arulbarker.github.io/panduan/aset/vo-studio/film-1.jpg" src="https://arulbarker.github.io/panduan/aset/vo-studio/film-1.mp4" aria-hidden="true"></video><figcaption style="--p:2%">0:58</figcaption></figure><figure><video muted loop playsinline preload="none" poster="https://arulbarker.github.io/panduan/aset/vo-studio/film-2.jpg" src="https://arulbarker.github.io/panduan/aset/vo-studio/film-2.mp4" aria-hidden="true"></video><figcaption style="--p:15%">9:18</figcaption></figure><figure><video muted loop playsinline preload="none" poster="https://arulbarker.github.io/panduan/aset/vo-studio/film-5.jpg" src="https://arulbarker.github.io/panduan/aset/vo-studio/film-5.mp4" aria-hidden="true"></video><figcaption style="--p:50%">32:13</figcaption></figure><figure><video muted loop playsinline preload="none" poster="https://arulbarker.github.io/panduan/aset/vo-studio/film-8.jpg" src="https://arulbarker.github.io/panduan/aset/vo-studio/film-8.mp4" aria-hidden="true"></video><figcaption style="--p:93%">59:18</figcaption></figure></div>
+  <div class="hp kecil"><video controls playsinline preload="none" poster="https://arulbarker.github.io/panduan/aset/vo-studio/iklan-satu-jam.jpg" src="https://arulbarker.github.io/panduan/aset/vo-studio/iklan-satu-jam.mp4"></video><button class="putar" type="button" aria-label="Putar video bukti dengan suara">Lihat buktinya, 25 detik</button></div>
+  <p class="subjudul">Dari Short 30 detik sampai film satu jam</p>
+  <p class="geser">Cuplikan video kami yang narasinya memakai VO Studio. Geser ke samping.</p>
+  <div class="strip"><figure><video muted loop playsinline preload="none" poster="https://arulbarker.github.io/panduan/aset/vo-studio/short-cb1.jpg" src="https://arulbarker.github.io/panduan/aset/vo-studio/short-cb1.mp4" aria-hidden="true"></video></figure><figure><video muted loop playsinline preload="none" poster="https://arulbarker.github.io/panduan/aset/vo-studio/short-bones1.jpg" src="https://arulbarker.github.io/panduan/aset/vo-studio/short-bones1.mp4" aria-hidden="true"></video></figure><figure><video muted loop playsinline preload="none" poster="https://arulbarker.github.io/panduan/aset/vo-studio/short-whatif.jpg" src="https://arulbarker.github.io/panduan/aset/vo-studio/short-whatif.mp4" aria-hidden="true"></video></figure><figure><video muted loop playsinline preload="none" poster="https://arulbarker.github.io/panduan/aset/vo-studio/short-cb2.jpg" src="https://arulbarker.github.io/panduan/aset/vo-studio/short-cb2.mp4" aria-hidden="true"></video></figure><figure><video muted loop playsinline preload="none" poster="https://arulbarker.github.io/panduan/aset/vo-studio/short-fakta.jpg" src="https://arulbarker.github.io/panduan/aset/vo-studio/short-fakta.mp4" aria-hidden="true"></video></figure><figure><video muted loop playsinline preload="none" poster="https://arulbarker.github.io/panduan/aset/vo-studio/short-bones2.jpg" src="https://arulbarker.github.io/panduan/aset/vo-studio/short-bones2.mp4" aria-hidden="true"></video></figure></div>
+</div></section>
+
+<section class="guna"><div class="isi">
+  <span class="cip">Yang bisa kamu lakukan</span>
+  <h2>Suara yang <em>nurut</em> sama maumu.</h2>
+  <ol class="fitur">
+    <li><span class="angka">30 SUARA</span><h3>Pilih narator yang cocok dengan videomu</h3><p>Pria dan wanita, dari yang ceria sampai yang berwibawa. Dengar pratinjaunya dulu, baru pakai.</p><figure class="layar"><img loading="lazy" width="992" height="590" src="https://arulbarker.github.io/panduan/aset/vo-studio/layar-suara.webp" alt="Layar Pustaka Suara VO Studio berisi daftar suara dengan tombol pratinjau"></figure></li>
+    <li><span class="angka">10 EMOSI + DIRECTOR</span><h3>Atur rasanya, bukan cuma katanya</h3><p>Pilih satu dari 10 emosi, atau tulis arahanmu sendiri di kotak Director seperti sutradara. Suaranya ikut.</p><div class="emosi"><span>Ceria</span><span>Tenang</span><span>Energik</span><span>Sedih</span><span>Ramah</span><span>Tegas</span><span>Pendongeng</span><span>Pembaca berita</span><span>Iklan</span><span>ASMR</span></div><figure class="layar sempit"><img loading="lazy" width="456" height="824" src="https://arulbarker.github.io/panduan/aset/vo-studio/layar-director.webp" alt="Layar Voice Over VO Studio dengan tag emosi dan kotak Director"></figure></li>
+    <li><span class="angka">NASKAH PANJANG</span><h3>Tempel naskah sepanjang apa pun</h3><p>Naskah panjang otomatis dipecah lalu disambung lagi jadi satu audio utuh. Kamu tidak perlu potong-potong manual.</p><figure class="layar"><img loading="lazy" width="700" height="590" src="https://arulbarker.github.io/panduan/aset/vo-studio/layar-panjang.webp" alt="Layar Naskah Panjang VO Studio berisi naskah cerita yang panjang"></figure></li>
+    <li><span class="angka">DIALOG</span><h3>Podcast dua pembicara dalam satu audio</h3><p>Tulis percakapannya, pilih suara tiap pembicara, jadi obrolan yang mengalir.</p><figure class="layar"><img loading="lazy" width="565" height="506" src="https://arulbarker.github.io/panduan/aset/vo-studio/layar-dialog.webp" alt="Layar Dialog VO Studio untuk percakapan dua pembicara"></figure></li>
+  </ol>
+  <ul class="lagi">
+    <li><b>Subtitle SRT</b>Ikut jadi, tinggal masuk ke aplikasi edit.</li>
+    <li><b>Kamus pengucapan</b>Ajari cara baca nama, merek, dan istilahmu.</li>
+    <li><b>WAV dan MP3</b>Unduh dalam format yang kamu butuhkan.</li>
+    <li><b>&plusmn;76 bahasa</b>Bikin versi bahasa lain untuk penonton luar.</li>
+  </ul>
+  <div class="ajak"><a class="beli" href="https://lynk.id/arullagi/r78npkp3vl0z/checkout">Ambil VO Studio sekarang<span>Rp99.000, tanpa langganan</span></a></div>
+</div></section>
+
+<section class="banding"><div class="isi">
+  <h2>Masih bayar suara tiap bulan?</h2>
+  <p class="ket">Biasa pakai ElevenLabs atau aplikasi suara langganan lain? Coba bandingkan cara bayarnya.</p>
+  <div class="kepala"><span>Aplikasi suara langganan</span><span>VO Studio</span></div>
+  <ul class="duel">
+    <li><div class="lama"><small>Bayar</small>Tagihan tiap bulan</div><div class="baru"><small>Bayar</small>Sekali saja</div></li>
+    <li><div class="lama"><small>Kuota</small>Karakter habis, nambah lagi</div><div class="baru"><small>Kuota</small>Generate tanpa batas</div></li>
+    <li><div class="lama"><small>Revisi naskah</small>Tiap revisi makan kuota</div><div class="baru"><small>Revisi naskah</small>Ulang sepuasnya</div></li>
+    <li><div class="lama"><small>Video panjang</small>Hitung-hitung dulu cukup atau tidak</div><div class="baru"><small>Video panjang</small>Tempel, langsung jadi satu audio</div></li>
+  </ul>
+</div></section>
+
+<section class="dapat"><div class="isi">
+  <span class="cip">Isi pembelianmu</span>
+  <h2>Sekali bayar, ini semua jadi milikmu.</h2>
+  <ul class="paket">
+    <li><span><b>Akses aplikasi VO Studio</b>Login pakai email, bisa di 2 perangkat.</span></li>
+    <li><span><b>30 suara dan 10 emosi</b>Plus arahan gaya bebas lewat Director.</span></li>
+    <li><span><b>Mode Dialog</b>Podcast atau percakapan 2 pembicara.</span></li>
+    <li><span><b>Mode Naskah Panjang</b>Otomatis dipecah dan disambung jadi satu audio.</span></li>
+    <li><span><b>Export subtitle SRT</b>Tanpa mengetik ulang takarir.</span></li>
+    <li><span><b>Kamus pengucapan</b>Supaya nama dan istilah dibaca benar.</span></li>
+    <li><span><b>Unduh WAV dan MP3</b>Output dalam &plusmn;76 bahasa.</span></li>
+    <li><span><b>Generate tanpa batas</b>Tanpa API key, tanpa biaya per generate.</span></li>
+  </ul>
+</div></section>
+
+<section class="cara"><div class="isi">
+  <span class="cip">Cara pakai</span>
+  <h2>Tiga langkah. <em>Hitungan detik.</em></h2>
+  <ol class="langkah">
+    <li><h3>Ketik atau tempel naskah</h3><p>Tulis langsung, atau impor berkas teks.</p><figure class="layar"><img loading="lazy" width="552" height="462" src="https://arulbarker.github.io/panduan/aset/vo-studio/layar-naskah.webp" alt="Naskah diketik di kotak Voice Over VO Studio"></figure></li>
+    <li><h3>Pilih suara dan gayanya</h3><p>Ambil satu dari 30 suara, beri emosi atau arahan.</p><figure class="layar sempit"><img loading="lazy" width="480" height="924" src="https://arulbarker.github.io/panduan/aset/vo-studio/layar-gaya.webp" alt="Memilih suara dan gaya di VO Studio"></figure></li>
+    <li><h3>Buat, lalu unduh</h3><p>Dengarkan hasilnya, unduh WAV, MP3, dan SRT.</p><figure class="layar"><img loading="lazy" width="552" height="462" src="https://arulbarker.github.io/panduan/aset/vo-studio/layar-hasil.webp" alt="Hasil voice over dengan tombol unduh WAV, MP3, dan SRT"></figure></li>
+  </ol>
+</div></section>
+
+<section class="bayar"><div class="isi">
+  <h2>Satu harga. <em>Tidak ada tagihan bulan depan.</em></h2>
+  <div class="label">
+    <p class="coret">Rp150.000</p>
+    <p class="harga"><small>Rp</small>99.000</p>
+    <p class="sekali">Bayar sekali. Generate tanpa batas.</p>
+    <ul><li><b>&#10003;</b> 30 suara, 10 emosi, Director</li><li><b>&#10003;</b> Dialog 2 pembicara dan naskah panjang</li><li><b>&#10003;</b> SRT, WAV, MP3, kamus pengucapan</li></ul>
+    <a class="beli" href="https://lynk.id/arullagi/r78npkp3vl0z/checkout">Beli VO Studio<span>Lanjut ke pembayaran</span></a>
+  </div>
+  <p class="bawah">Pembayaran aman lewat Lynk. Akses dikirim ke email yang kamu isi saat membeli.</p>
+</div></section>
+
+<section class="tanya"><div class="isi">
+  <h2>Masih ragu? Ini jawabannya.</h2>
+  <div class="daftar"><details><summary>Benar generate tanpa batas?</summary><p>VO Studio tidak memasang kuota karakter dan tidak menarik biaya per generate. Kamu bebas membuat dan merevisi voice over sebanyak yang kamu perlu. Pemakaian mengikuti kuota akun Google/Gemini yang kamu pakai.</p></details><details><summary>Ada biaya bulanan?</summary><p>Tidak ada. Rp99.000 dibayar sekali, tanpa perpanjangan.</p></details><details><summary>Perlu API key atau pengaturan teknis?</summary><p>Tidak perlu. Cukup login pakai email, lalu langsung dipakai.</p></details><details><summary>Bisa dipakai di berapa perangkat?</summary><p>Satu pembelian untuk 2 perangkat dengan email yang sama.</p></details><details><summary>Naskahku panjang sekali. Bisa?</summary><p>Bisa. Pakai mode Naskah Panjang: naskah otomatis dipecah, lalu hasilnya disambung jadi satu audio utuh. Film animasi 1 jam 4 menit di atas dinarasikan dengan cara ini.</p></details><details><summary>Bisa bahasa selain Indonesia?</summary><p>Bisa. Output tersedia dalam sekitar 76 bahasa.</p></details><details><summary>Podcast bisa berapa pembicara?</summary><p>Maksimal 2 pembicara dalam satu audio.</p></details><details><summary>Hasilnya berupa apa?</summary><p>Audio WAV atau MP3, plus subtitle SRT kalau kamu butuh takarir.</p></details></div>
+  <p class="catatan">Catatan: VO Studio berjalan di Gemini, jadi pemakaian mengikuti kuota akun Google/Gemini yang kamu pakai. Mode Dialog maksimal 2 pembicara per audio. Butuh koneksi internet.</p>
+</div></section>
+
+<section class="tutup"><div class="isi">
+  <div class="gel" aria-hidden="true"><i style="--t:73;--n:0"></i><i style="--t:70;--n:1"></i><i style="--t:47;--n:2"></i><i style="--t:98;--n:3"></i><i style="--t:44;--n:4"></i><i style="--t:51;--n:5"></i><i style="--t:53;--n:6"></i><i style="--t:39;--n:0"></i><i style="--t:33;--n:1"></i><i style="--t:54;--n:2"></i><i style="--t:71;--n:3"></i><i style="--t:89;--n:4"></i><i style="--t:90;--n:5"></i><i style="--t:33;--n:6"></i><i style="--t:84;--n:0"></i><i style="--t:47;--n:1"></i><i style="--t:75;--n:2"></i><i style="--t:100;--n:3"></i><i style="--t:97;--n:4"></i><i style="--t:49;--n:5"></i><i style="--t:69;--n:6"></i><i style="--t:71;--n:0"></i><i style="--t:49;--n:1"></i><i style="--t:41;--n:2"></i><i style="--t:81;--n:3"></i><i style="--t:44;--n:4"></i><i style="--t:94;--n:5"></i><i style="--t:65;--n:6"></i><i style="--t:32;--n:0"></i><i style="--t:89;--n:1"></i><i style="--t:33;--n:2"></i><i style="--t:82;--n:3"></i><i style="--t:62;--n:4"></i><i style="--t:73;--n:5"></i></div>
+  <h2>Videomu sudah jadi. <em>Kasih suaranya sekarang.</em></h2>
+  <p class="ket">Naskah berikutnya bisa langsung kamu jadikan voice over hari ini.</p>
+  <div class="ajak"><a class="beli" href="https://lynk.id/arullagi/r78npkp3vl0z/checkout">Ambil VO Studio, Rp99.000<span>Bayar sekali, generate tanpa batas</span></a></div>
+  <p class="kaki">VO Studio oleh arul.cg</p>
+</div></section>
+</div>
+<script>
+(function(){
+  var akar=document.getElementById("vo");if(!akar)return;akar.className+=" js";
+  function semua(s){return Array.prototype.slice.call(akar.querySelectorAll(s))}
+  var pemutar=semua(".pm"),layar=semua(".hp video");
+  function diam(kecuali){
+    pemutar.forEach(function(p){var a=p.querySelector("audio");if(a!==kecuali&&!a.paused)a.pause()});
+    layar.forEach(function(v){if(v!==kecuali&&!v.paused)v.pause()});
+  }
+  pemutar.forEach(function(p){
+    var a=p.querySelector("audio"),t=p.querySelector("button");
+    t.addEventListener("click",function(){if(a.paused){diam(a);a.play()}else a.pause()});
+    a.addEventListener("play",function(){p.classList.add("main");t.setAttribute("aria-pressed","true")});
+    ["pause","ended"].forEach(function(e){a.addEventListener(e,function(){p.classList.remove("main");t.setAttribute("aria-pressed","false")})});
+  });
+  semua(".hp").forEach(function(h){
+    var v=h.querySelector("video"),t=h.querySelector(".putar");v.removeAttribute("controls");
+    t.addEventListener("click",function(){diam(v);v.play()});
+    v.addEventListener("play",function(){diam(v);v.setAttribute("controls","");h.classList.add("jalan")});
+  });
+  var bisu=semua("video[muted]");
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(d){d.forEach(function(e){var v=e.target;if(e.isIntersecting){var j=v.play();if(j&&j.catch)j.catch(function(){})}else v.pause()})},{threshold:.35});
+    bisu.forEach(function(v){v.muted=true;io.observe(v)});
+  }
+})();
+</script>
