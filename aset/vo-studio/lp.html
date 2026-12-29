@@ -237,7 +237,7 @@ Pertama, pakai cahaya dari jendela.</div>
   <h2>Film animasi satu jam. Narasinya dari sini.</h2>
   <p class="durasi">1:04:57</p>
   <p class="ket">Durasi film animasi ini di channel YouTube kami. <b>Semua narasi ceritanya dibuat di VO Studio</b>, tanpa kuota karakter.</p>
-  <div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/XAsAgr-74rQ?start=60&rel=0&playsinline=1" title="Film animasi 1 jam, narasi dibuat di VO Studio" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+  <div class="yt"><iframe data-yt="XAsAgr-74rQ" data-mulai="44" src="https://www.youtube-nocookie.com/embed/XAsAgr-74rQ" title="Film animasi 1 jam, narasi dibuat di VO Studio" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
   <p class="asli">Putar, lalu dengar sendiri naratornya. <a class="ytl" href="https://youtu.be/XAsAgr-74rQ" target="_blank" rel="noopener">Buka di YouTube</a></p>
   <div class="hp kecil"><video controls playsinline preload="none" poster="https://arulbarker.github.io/panduan/aset/vo-studio/iklan-satu-jam.jpg" src="https://arulbarker.github.io/panduan/aset/vo-studio/iklan-satu-jam.mp4"></video><button class="putar" type="button" aria-label="Putar video bukti dengan suara">Lihat buktinya, 25 detik</button></div>
   <p class="subjudul">Dari Short 30 detik sampai film satu jam</p>
@@ -330,6 +330,7 @@ Pertama, pakai cahaya dari jendela.</div>
 (function(){
   var akar=document.getElementById("vo");if(!akar)return;akar.className+=" js";
   function semua(s){return Array.prototype.slice.call(akar.querySelectorAll(s))}
+  semua("iframe[data-yt]").forEach(function(f){f.src="https://www.youtube-nocookie.com/embed/"+f.getAttribute("data-yt")+"?"+["start="+f.getAttribute("data-mulai"),"rel=0","playsinline=1"].join("&")});
   var pemutar=semua(".pm"),layar=semua(".hp video");
   function diam(kecuali){
     pemutar.forEach(function(p){var a=p.querySelector("audio");if(a!==kecuali&&!a.paused)a.pause()});
