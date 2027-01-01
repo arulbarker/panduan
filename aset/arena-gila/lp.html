@@ -65,10 +65,10 @@ body{margin:0}
 .ag .alat{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between;margin-top:16px}
 .ag .alat p{font-weight:600}
 .ag .acak{appearance:none;border:2px solid var(--tinta);background:none;color:var(--tinta);font:700 17px/1 Barlow,sans-serif;padding:13px 18px;border-radius:6px;cursor:pointer}
-.ag .acak:hover{background:var(--tinta);color:var(--kuning)}
+@media(hover:hover){.ag .acak:hover{background:var(--tinta);color:var(--kuning)}}
 .ag .kandang{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px}
 .ag .kandang button{appearance:none;border:0;background:#ffcb47;border-radius:5px;padding:8px 5px 7px;cursor:pointer;font:600 11.5px/1.2 Barlow,sans-serif;color:var(--tinta);min-width:0;overflow:hidden;transition:background .15s}
-.ag .kandang button:hover{background:#ffdd80}
+@media(hover:hover){.ag .kandang button:not(.sudut-kiri):not(.sudut-kanan):hover{background:#ffdd80}}
 .ag .kandang img{width:100%;height:13cqi;max-height:86px;object-fit:contain;margin-bottom:6px;pointer-events:none}
 .ag .kandang span{display:flex;align-items:center;justify-content:center;min-height:2.4em}
 .ag .kandang .sudut-kiri{background:var(--merah);color:#fff}
