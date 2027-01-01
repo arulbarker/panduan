@@ -1,0 +1,274 @@
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Arena Gila: bikin video adu dino sendiri</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Barlow:wght@400;500;600;700&display=swap");
+body{margin:0}
+.ag{--kuning:#f6b71c;--tinta:#17120c;--merah:#c4231a;--laut:#0b4a66;--putih:#fffdf8;--abu:#c9bfae;container-type:inline-size;font:400 17px/1.55 Barlow,"Segoe UI",sans-serif;color:var(--tinta);background:var(--kuning);text-align:left;overflow:hidden;-webkit-text-size-adjust:100%}
+.ag *{box-sizing:border-box}
+.ag h1,.ag h2,.ag h3,.ag p,.ag ul,.ag ol,.ag figure{margin:0;padding:0;border:0}
+.ag ul,.ag ol{list-style:none}
+.ag img,.ag video{display:block;max-width:100%}
+.ag h1,.ag h2,.ag .poster,.ag .tayang{font-family:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;font-weight:900;text-transform:uppercase;color:inherit;text-wrap:balance}
+.ag h1{font-size:clamp(50px,15.4cqi,128px);line-height:.88;letter-spacing:-.005em}
+.ag h2{font-size:clamp(42px,12.4cqi,86px);line-height:.92}
+.ag h3{font:700 20px/1.25 Barlow,sans-serif;color:inherit}
+.ag section{position:relative;padding:60px 0}
+.ag .isi{width:min(1120px,100% - 36px);margin:0 auto;position:relative}
+.ag .ket{max-width:58ch;margin-top:14px;font-size:18px}
+.ag a{color:inherit}
+.ag .beli{display:block;text-align:center;text-decoration:none;font:700 20px/1.2 Barlow,sans-serif;background:var(--merah);color:#fff;padding:19px 22px;border-radius:6px;box-shadow:0 5px 0 #7d120c;transition:transform .12s,box-shadow .12s}
+.ag .beli:hover{transform:translateY(2px);box-shadow:0 3px 0 #7d120c}
+.ag .beli:active{transform:translateY(5px);box-shadow:none}
+.ag :focus-visible{outline:3px solid #1b6fd0;outline-offset:3px}
+.ag .bawah{margin-top:16px;font-size:16px;font-weight:600}
+.ag .gelap{background:var(--tinta);color:var(--putih)}
+.ag .gelap .ket{color:#e6dccb}
+.ag .biru{background:var(--laut);color:#fff}
+.ag .terang{background:var(--putih)}
+.ag .garis{height:22px;background:repeating-linear-gradient(-55deg,var(--tinta) 0 22px,var(--kuning) 22px 44px)}
+
+.ag .buka{padding:26px 0 46px}
+.ag .merek{font-size:25px;line-height:1;margin-bottom:22px!important}
+.ag .panggung{position:relative;margin:20px -18px 0;padding-top:25cqi}
+.ag .panggung video{width:100%;aspect-ratio:4/3;object-fit:cover;background:#26404a}
+.ag .panggung .petarung{position:absolute;bottom:calc(75cqi - 2.5cqi);height:29cqi;width:auto;max-width:none;z-index:2;filter:drop-shadow(0 6px 3px rgba(23,18,12,.35))}
+.ag .petarung.kiri{left:1%;transform:scaleX(-1)}
+.ag .petarung.kanan{right:1%}
+.ag .asli{font-size:14px;font-weight:600;padding:9px 18px 0}
+.ag .ajak{margin-top:24px}
+
+.ag .hitung{display:grid;gap:0;margin-top:6px}
+.ag .tayang{line-height:.84}
+.ag .besar{font-size:clamp(104px,33cqi,290px);color:var(--kuning);margin-left:-.02em!important}
+.ag .kartu{display:grid;grid-template-columns:1fr 1fr;gap:22px 12px;margin-top:30px}
+.ag .kartu .satu{grid-column:1/-1}
+.ag .bingkai{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#000;border-radius:4px;text-decoration:none}
+.ag .bingkai img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.ag .bingkai:hover img{transform:scale(1.04)}
+.ag .bingkai iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ag .bingkai i{position:absolute;left:50%;top:50%;width:54px;height:38px;margin:-19px 0 0 -27px;border-radius:9px;background:#e1251b}
+.ag .bingkai i:after{content:"";position:absolute;left:21px;top:10px;border:9px solid transparent;border-left:15px solid #fff;border-right:0}
+.ag .kartu .tayang{font-size:clamp(33px,9.4cqi,52px);color:var(--kuning);margin-top:10px}
+.ag .kartu .satu .tayang{font-size:clamp(50px,14cqi,84px)}
+.ag .kartu .judul{font-size:15px;line-height:1.35;margin-top:5px;color:#e6dccb}
+.ag .catat{margin-top:28px!important;font-size:14.5px;line-height:1.5;color:var(--abu);max-width:68ch}
+
+.ag .ring{display:grid;grid-template-columns:1fr 1fr;align-items:end;margin-top:26px;position:relative;background:linear-gradient(112deg,var(--merah) 0 50%,var(--laut) 50.2% 100%);border-radius:6px;overflow:hidden;padding:26px 8px 18px;color:#fff;text-align:center}
+.ag .ring figure{display:flex;flex-direction:column;justify-content:flex-end;min-width:0}
+.ag .ring img{width:100%;height:33cqi;max-height:290px;object-fit:contain;object-position:bottom;filter:drop-shadow(0 8px 5px rgba(0,0,0,.4))}
+.ag .ring .kiri img{transform:scaleX(-1)}
+.ag .ring .poster{font-size:clamp(23px,6.2cqi,46px);line-height:1;margin-top:12px;overflow-wrap:anywhere}
+.ag .ring b{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%) rotate(-8deg);z-index:2;font:900 clamp(50px,13cqi,110px)/1 "Big Shoulders Display",Impact,sans-serif;color:var(--kuning);text-shadow:3px 3px 0 var(--tinta)}
+.ag .ring.masuk .kiri{animation:ag-kiri .42s cubic-bezier(.2,1.2,.4,1)}
+.ag .ring.masuk .kanan{animation:ag-kanan .42s cubic-bezier(.2,1.2,.4,1)}
+@keyframes ag-kiri{from{transform:translateX(-45%)}}
+@keyframes ag-kanan{from{transform:translateX(45%)}}
+.ag .alat{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between;margin-top:16px}
+.ag .alat p{font-weight:600}
+.ag .acak{appearance:none;border:2px solid var(--tinta);background:none;color:var(--tinta);font:700 17px/1 Barlow,sans-serif;padding:13px 18px;border-radius:6px;cursor:pointer}
+.ag .acak:hover{background:var(--tinta);color:var(--kuning)}
+.ag .kandang{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px}
+.ag .kandang button{appearance:none;border:0;background:#ffcb47;border-radius:5px;padding:8px 5px 7px;cursor:pointer;font:600 11.5px/1.2 Barlow,sans-serif;color:var(--tinta);min-width:0;overflow:hidden;transition:background .15s}
+.ag .kandang button:hover{background:#ffdd80}
+.ag .kandang img{width:100%;height:13cqi;max-height:86px;object-fit:contain;margin-bottom:6px;pointer-events:none}
+.ag .kandang span{display:flex;align-items:center;justify-content:center;min-height:2.4em}
+.ag .kandang .sudut-kiri{background:var(--merah);color:#fff}
+.ag .kandang .sudut-kanan{background:var(--laut);color:#fff}
+
+.ag .putar{margin:26px -18px 0;position:relative;background:#000}
+.ag .putar video{width:100%;aspect-ratio:16/9}
+.ag .putar button{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);appearance:none;border:0;border-radius:6px;background:var(--kuning);color:var(--tinta);font:700 19px/1 Barlow,sans-serif;padding:19px 24px 19px 52px;cursor:pointer;white-space:nowrap;box-shadow:0 5px 0 #7c5600}
+.ag .putar button:before{content:"";position:absolute;left:24px;top:18px;border:10px solid transparent;border-left:17px solid var(--tinta);border-right:0}
+.ag .putar button[hidden]{display:none}
+.ag .langkah{display:grid;gap:24px;margin-top:36px;counter-reset:l}
+.ag .langkah li{counter-increment:l;display:grid;grid-template-columns:58px 1fr;align-items:start}
+.ag .langkah li:before{content:counter(l);font:900 72px/.8 "Big Shoulders Display",Impact,sans-serif;color:var(--kuning)}
+.ag .langkah p{margin-top:4px;color:#d7e8ef}
+.ag .layar{margin:38px -18px 0!important}
+.ag .layar img{width:100%;height:auto}
+.ag .biru .kecil{font-size:15px;margin-top:12px;color:#d7e8ef}
+
+.ag .arena{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+.ag .arena figure{position:relative;overflow:hidden;border-radius:4px;background:#333}
+.ag .arena video{width:100%;aspect-ratio:4/5;object-fit:cover}
+.ag .arena figcaption{position:absolute;inset:auto 0 0;padding:44px 12px 10px;font-size:clamp(26px,7.4cqi,38px);line-height:.95;color:#fff;background:linear-gradient(transparent,rgba(10,8,5,.82))}
+.ag .jalan{display:grid;gap:18px;margin-top:40px}
+.ag .jalan img{width:100%;height:auto;border-radius:4px}
+.ag .jalan p{margin-top:8px;color:#e6dccb}
+
+.ag .tiga{display:grid;gap:12px;margin-top:26px}
+.ag .tiga video,.ag .empat video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:#555}
+.ag .daftar{display:flex;flex-wrap:wrap;gap:7px;margin-top:22px}
+.ag .daftar li{font-weight:600;font-size:15px;line-height:1;padding:9px 12px;background:var(--tinta);color:var(--kuning);border-radius:3px}
+
+.ag .empat{display:grid;grid-template-columns:1fr 1fr;gap:16px 10px;margin-top:26px}
+.ag .empat figcaption{font-weight:700;font-size:16px;margin-top:7px}
+.ag .bentuk{display:grid;grid-template-columns:36% 1fr;gap:16px;align-items:end;margin-top:28px}
+.ag .bentuk video{width:100%;background:#333}
+.ag .bentuk .hp{aspect-ratio:9/16;object-fit:cover;border:6px solid var(--tinta);border-radius:22px}
+.ag .bentuk .tv{aspect-ratio:16/9;object-fit:cover;border:6px solid var(--tinta);border-radius:6px}
+.ag .bentuk figcaption{font-weight:600;font-size:15px;line-height:1.3;margin-top:10px}
+
+.ag .harga{background:var(--merah);color:#fff}
+.ag .angka{font-size:clamp(112px,36cqi,260px);line-height:.82;color:var(--kuning);margin-top:22px!important}
+.ag .harga .beli{background:var(--kuning);color:var(--tinta);box-shadow:0 5px 0 #7c5600;margin-top:28px}
+.ag .harga .sekali{font-size:20px;font-weight:600;margin-top:14px}
+.ag .dapat{margin-top:28px;border-top:2px solid rgba(255,255,255,.35)}
+.ag .dapat li{padding:13px 0;border-bottom:2px solid rgba(255,255,255,.35);font-size:18px;line-height:1.35}
+.ag .dapat b{font-weight:700}
+
+.ag details{border-bottom:2px solid var(--tinta)}
+.ag .tanya{margin-top:22px;border-top:2px solid var(--tinta)}
+.ag summary{cursor:pointer;list-style:none;font-weight:700;font-size:18px;line-height:1.3;padding:17px 36px 17px 0;position:relative}
+.ag summary::-webkit-details-marker{display:none}
+.ag summary:after{content:"+";position:absolute;right:4px;top:9px;font:900 34px/1 "Big Shoulders Display",sans-serif;color:var(--merah)}
+.ag details[open] summary:after{content:"\2212"}
+.ag details p{padding:0 26px 20px 0;max-width:66ch}
+
+.ag .tutup{padding-bottom:30px}
+.ag .raja{width:min(100%,620px);margin:18px auto -6px;filter:drop-shadow(0 12px 7px rgba(23,18,12,.35))}
+.ag .hukum{font-size:13.5px;line-height:1.5;margin-top:38px!important;color:#4c3a10;max-width:74ch}
+
+@container (min-width:700px){
+.ag section{padding:96px 0}
+.ag .beli{display:inline-block;padding:21px 40px}
+.ag .buka{padding:34px 0 84px}
+.ag .buka .isi{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);grid-template-rows:auto auto 1fr;column-gap:44px;align-items:start}
+.ag .merek{font-size:30px}
+.ag h1{font-size:clamp(54px,6.7cqi,96px);grid-column:1}
+.ag .panggung{grid-column:2;grid-row:1/5;margin:0;padding-top:13cqi}
+.ag .buka .merek{grid-column:1}
+.ag .panggung video{aspect-ratio:16/9;border-radius:6px}
+.ag .panggung .petarung{bottom:auto;top:1.2cqi;height:13cqi}
+.ag .asli{padding:10px 0 0}
+.ag h2{font-size:clamp(54px,7.4cqi,86px);max-width:15ch}
+.ag .lebar h2{max-width:20ch}
+.ag .besar{font-size:clamp(170px,23cqi,300px);white-space:nowrap}
+.ag .hitung h2{max-width:none;margin-top:14px}
+.ag .kartu{grid-template-columns:repeat(4,1fr);gap:28px 16px;margin-top:44px}
+.ag .kartu .satu{grid-column:span 2;grid-row:span 2}
+.ag .kartu .tayang{font-size:44px}
+.ag .kartu .satu .tayang{font-size:92px}
+.ag .ring{padding:38px 20px 24px}
+.ag .ring img{height:27cqi}
+.ag .kandang{grid-template-columns:repeat(10,1fr)}
+.ag .kandang img{height:6cqi}
+.ag .kandang button{font-size:12px}
+.ag .putar,.ag .layar{margin-left:0!important;margin-right:0!important}
+.ag .putar video,.ag .layar img{border-radius:6px}
+.ag .langkah{grid-template-columns:repeat(3,1fr);gap:30px}
+.ag .arena{grid-template-columns:repeat(4,1fr);gap:14px}
+.ag .arena figcaption{font-size:clamp(28px,3.4cqi,38px)}
+.ag .jalan{grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;margin-top:60px}
+.ag .tiga{grid-template-columns:repeat(3,1fr);gap:16px}
+.ag .empat{grid-template-columns:repeat(4,1fr);gap:16px}
+.ag .bentuk{grid-template-columns:minmax(0,250px) 1fr;gap:36px;margin-top:40px}
+.ag .harga .isi{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:start}
+.ag .angka{font-size:clamp(150px,21cqi,240px)}
+.ag .dapat{margin-top:0}
+.ag .faq .isi{display:grid;grid-template-columns:.7fr 1.3fr;gap:50px}
+.ag .tanya{margin-top:0}
+.ag .tutup .isi{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px 40px}
+.ag .tutup h2{align-self:end}
+.ag .akhir{grid-column:1;grid-row:2}
+.ag .tutup .hukum{grid-column:1/-1}
+.ag .raja{margin:0;grid-column:2;grid-row:1/3;align-self:center}
+}
+@media (prefers-reduced-motion:reduce){.ag *{animation:none!important;transition:none!important}}
+</style>
+<div class="ag">
+<section class="buka"><div class="isi">
+<p class="merek poster">Arena Gila</p>
+<h1>Video adu dino ditonton jutaan kali. Giliranmu bikin.</h1>
+<div class="panggung">
+<img class="petarung kiri" src="https://arulbarker.github.io/panduan/aset/arena-gila/d-trex.webp" alt="T-Rex" width="300" height="190"><img class="petarung kanan" src="https://arulbarker.github.io/panduan/aset/arena-gila/d-spino.webp" alt="Spinosaurus" width="300" height="190">
+<video autoplay muted loop playsinline src="https://arulbarker.github.io/panduan/aset/arena-gila/utama.mp4" poster="https://arulbarker.github.io/panduan/aset/arena-gila/utama.webp" aria-label="Cuplikan pertarungan dino yang direkam di Arena Gila"></video>
+<p class="asli">Semua adegan ini direkam langsung di Arena Gila.</p>
+</div>
+<div class="ajak"><p class="ket" style="margin:0 0 20px">Pilih dinonya, pasang rintangannya, tekan Rekam. Begitu kamu tekan Stop, videonya sudah jadi.</p>
+<a class="beli" href="https://lynk.id/arullagi/d4v4x8rw09x3/checkout">Bikin video pertamaku</a><p class="bawah">Rp199.000 sekali bayar, untuk komputer Windows.</p></div>
+</div></section>
+
+<section class="gelap"><div class="isi">
+<div class="hitung"><p class="tayang besar">671 juta</p>
+<h2>tayangan, dari 107 video adu hewan dan monster</h2></div>
+<p class="ket">Itu baru yang kami hitung di YouTube, dan tiap videonya tembus satu juta tayangan. Dua belas di antaranya baru tayang tahun 2026. Ketuk untuk menonton.</p>
+<div class="kartu"><figure class=satu><a class="bingkai" data-yt="I1KQIh5NpeU" data-mulai="0" href="https://www.youtube.com/watch?v=I1KQIh5NpeU" target="_blank" rel="noopener" aria-label="Putar The Toughest Of All"><img src="https://i.ytimg.com/vi/I1KQIh5NpeU/maxresdefault.jpg" alt="" loading="lazy"><i></i></a><figcaption><p class="tayang">24 juta</p><p class="judul">The Toughest Of All<br>Kup</p></figcaption></figure><figure><a class="bingkai" data-yt="RS_Y4YItNFo" data-mulai="0" href="https://www.youtube.com/watch?v=RS_Y4YItNFo" target="_blank" rel="noopener" aria-label="Putar Mega Punch"><img src="https://i.ytimg.com/vi/RS_Y4YItNFo/hqdefault.jpg" alt="" loading="lazy"><i></i></a><figcaption><p class="tayang">17,9 juta</p><p class="judul">Mega Punch<br>Kup</p></figcaption></figure><figure><a class="bingkai" data-yt="uCdsF-dpKNs" data-mulai="0" href="https://www.youtube.com/watch?v=uCdsF-dpKNs" target="_blank" rel="noopener" aria-label="Putar Tarik tambang dino"><img src="https://i.ytimg.com/vi/uCdsF-dpKNs/hqdefault.jpg" alt="" loading="lazy"><i></i></a><figcaption><p class="tayang">9,8 juta</p><p class="judul">Tarik tambang dino<br>Trex club</p></figcaption></figure><figure><a class="bingkai" data-yt="sFp_Ngko0pA" data-mulai="0" href="https://www.youtube.com/watch?v=sFp_Ngko0pA" target="_blank" rel="noopener" aria-label="Putar Dinosaur Power Tournament"><img src="https://i.ytimg.com/vi/sFp_Ngko0pA/hqdefault.jpg" alt="" loading="lazy"><i></i></a><figcaption><p class="tayang">9,6 juta</p><p class="judul">Dinosaur Power Tournament<br>Kup</p></figcaption></figure><figure><a class="bingkai" data-yt="5NkmD25kIxE" data-mulai="0" href="https://www.youtube.com/watch?v=5NkmD25kIxE" target="_blank" rel="noopener" aria-label="Putar Hewan purba lawan dino, tayang Desember 2025"><img src="https://i.ytimg.com/vi/5NkmD25kIxE/hqdefault.jpg" alt="" loading="lazy"><i></i></a><figcaption><p class="tayang">7,7 juta</p><p class="judul">Hewan purba lawan dino, tayang Desember 2025<br>Animals Beast Revolt</p></figcaption></figure><figure><a class="bingkai" data-yt="M4UQDHCpr7c" data-mulai="60" href="https://www.youtube.com/watch?v=M4UQDHCpr7c" target="_blank" rel="noopener" aria-label="Putar Ini Jadinya Kalo Kingkong Tauran!!!"><img src="https://i.ytimg.com/vi/M4UQDHCpr7c/hqdefault.jpg" alt="" loading="lazy"><i></i></a><figcaption><p class="tayang">7,2 juta</p><p class="judul">Ini Jadinya Kalo Kingkong Tauran!!!<br>Obit, Indonesia</p></figcaption></figure><figure><a class="bingkai" data-yt="xpQ9JIl-tIo" data-mulai="0" href="https://www.youtube.com/watch?v=xpQ9JIl-tIo" target="_blank" rel="noopener" aria-label="Putar Dino lawan kepala dino raksasa, tayang Agustus 2025"><img src="https://i.ytimg.com/vi/xpQ9JIl-tIo/hqdefault.jpg" alt="" loading="lazy"><i></i></a><figcaption><p class="tayang">2,8 juta</p><p class="judul">Dino lawan kepala dino raksasa, tayang Agustus 2025<br>ARBS Crown</p></figcaption></figure><figure><a class="bingkai" data-yt="fOFp8TmAqFE" data-mulai="0" href="https://www.youtube.com/watch?v=fOFp8TmAqFE" target="_blank" rel="noopener" aria-label="Putar Balap dino di jalan zigzag, tayang April 2026"><img src="https://i.ytimg.com/vi/fOFp8TmAqFE/hqdefault.jpg" alt="" loading="lazy"><i></i></a><figcaption><p class="tayang">1,9 juta</p><p class="judul">Balap dino di jalan zigzag, tayang April 2026<br>Animal Doodle TV</p></figcaption></figure><figure><a class="bingkai" data-yt="4saWVIBVmeQ" data-mulai="0" href="https://www.youtube.com/watch?v=4saWVIBVmeQ" target="_blank" rel="noopener" aria-label="Putar Dino api lawan dino es, tayang Juli 2026"><img src="https://i.ytimg.com/vi/4saWVIBVmeQ/hqdefault.jpg" alt="" loading="lazy"><i></i></a><figcaption><p class="tayang">1,1 juta</p><p class="judul">Dino api lawan dino es, tayang Juli 2026<br>ARBS KING</p></figcaption></figure></div>
+<p class="catat">Video di atas milik channel masing-masing dan dibuat dengan simulator lain, bukan dengan Arena Gila. Kami tampilkan sebagai contoh jenis videonya. Jumlah tayangan per 1 Januari 2027.</p>
+</div></section>
+
+<section class="lebar"><div class="isi">
+<h2>Siapa menang kalau mereka diadu?</h2>
+<p class="ket">Setiap video dimulai dari pertanyaan itu. Coba pasangkan dua dino.</p>
+<div class="ring" id="ag-ring"><figure class="kiri"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-trex.webp" alt=""><figcaption class="poster">T-Rex</figcaption></figure><b aria-hidden="true">VS</b><figure class="kanan"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-spino.webp" alt=""><figcaption class="poster">Spinosaurus</figcaption></figure></div>
+<div class="alat"><p>20 dino, 190 pasangan duel.</p><button type="button" class="acak" id="ag-acak">Acak lawannya</button></div>
+<div class="kandang" id="ag-kandang"><button type="button" data-d="trex" data-n="T-Rex"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-trex.webp" alt=""><span>T-Rex</span></button><button type="button" data-d="spino" data-n="Spinosaurus"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-spino.webp" alt=""><span>Spinosaurus</span></button><button type="button" data-d="giga" data-n="Giganotosaurus"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-giga.webp" alt=""><span>Giganoto&shy;saurus</span></button><button type="button" data-d="tricera" data-n="Triceratops"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-tricera.webp" alt=""><span>Triceratops</span></button><button type="button" data-d="raptor" data-n="Raptor"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-raptor.webp" alt=""><span>Raptor</span></button><button type="button" data-d="mosa" data-n="Mosasaurus"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-mosa.webp" alt=""><span>Mosasaurus</span></button><button type="button" data-d="carno" data-n="Carnotaurus"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-carno.webp" alt=""><span>Carnotaurus</span></button><button type="button" data-d="ankylo" data-n="Ankylosaurus"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-ankylo.webp" alt=""><span>Ankylosaurus</span></button><button type="button" data-d="allo" data-n="Allosaurus"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-allo.webp" alt=""><span>Allosaurus</span></button><button type="button" data-d="stego" data-n="Stegosaurus"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-stego.webp" alt=""><span>Stegosaurus</span></button><button type="button" data-d="dilopho" data-n="Dilophosaurus"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-dilopho.webp" alt=""><span>Dilopho&shy;saurus</span></button><button type="button" data-d="therizi" data-n="Therizinosaurus"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-therizi.webp" alt=""><span>Therizino&shy;saurus</span></button><button type="button" data-d="tarbo" data-n="Tarbosaurus"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-tarbo.webp" alt=""><span>Tarbosaurus</span></button><button type="button" data-d="styra" data-n="Styracosaurus"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-styra.webp" alt=""><span>Styraco&shy;saurus</span></button><button type="button" data-d="ptera" data-n="Pteranodon"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-ptera.webp" alt=""><span>Pteranodon</span></button><button type="button" data-d="brachio" data-n="Brachiosaurus"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-brachio.webp" alt=""><span>Brachio&shy;saurus</span></button><button type="button" data-d="pachy" data-n="Pachycephalosaurus"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-pachy.webp" alt=""><span>Pachycephalo&shy;saurus</span></button><button type="button" data-d="parasau" data-n="Parasaurolophus"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-parasau.webp" alt=""><span>Parasauro&shy;lophus</span></button><button type="button" data-d="plesio" data-n="Plesiosaurus"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-plesio.webp" alt=""><span>Plesiosaurus</span></button><button type="button" data-d="galli" data-n="Gallimimus"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/d-galli.webp" alt=""><span>Gallimimus</span></button></div>
+<div class="ajak"><a class="beli" href="https://lynk.id/arullagi/d4v4x8rw09x3/checkout">Adu mereka di komputerku</a><p class="bawah">Bisa juga satu raksasa lawan sepuluh, atau tim lawan tim.</p></div>
+</div></section>
+
+<section class="biru"><div class="isi">
+<h2>Tekan Stop, videonya jadi</h2>
+<p class="ket">Ini satu rekaman utuh, 64 detik, keluar dari aplikasi tanpa diedit. Musik dan suaranya sudah ikut.</p>
+<div class="putar"><video controls playsinline preload="none" src="https://arulbarker.github.io/panduan/aset/arena-gila/utuh.mp4" poster="https://arulbarker.github.io/panduan/aset/arena-gila/utuh.webp"></video><button type="button" id="ag-putar">Putar dengan suara</button></div>
+<ol class="langkah">
+<li><div><h3>Taruh petarungnya</h3><p>Klik nama dino, lalu klik tempatnya di arena. Atau mulai dari contoh yang sudah siap.</p></div></li>
+<li><div><h3>Tekan Main</h3><p>Mereka mencari lawan, menyerang, terlempar, dan jatuh sendiri.</p></div></li>
+<li><div><h3>Tekan Rekam, lalu Stop</h3><p>Video 1080p langsung tersimpan di komputermu dan siap diunggah.</p></div></li>
+</ol>
+<figure class="layar"><picture><source media="(max-width:699px)" srcset="https://arulbarker.github.io/panduan/aset/arena-gila/aplikasi-hp.webp" width="1138" height="813"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/aplikasi.webp" width="1440" height="860" loading="lazy" alt="Tampilan Arena Gila: daftar dino di kiri, arena di tengah, pilihan kamera dan tombol Rekam di bawah"></picture></figure>
+<p class="kecil">Tampilan asli aplikasinya, berbahasa Indonesia.</p>
+</div></section>
+
+<section class="gelap"><div class="isi">
+<h2>Laut, gurun, hutan, atau tengah kota</h2>
+<div class="arena"><figure><video muted loop playsinline preload="none" src="https://arulbarker.github.io/panduan/aset/arena-gila/laut.mp4" poster="https://arulbarker.github.io/panduan/aset/arena-gila/laut.webp" aria-hidden="true"></video><figcaption class="poster">Jembatan laut</figcaption></figure><figure><video muted loop playsinline preload="none" src="https://arulbarker.github.io/panduan/aset/arena-gila/gurun.mp4" poster="https://arulbarker.github.io/panduan/aset/arena-gila/gurun.webp" aria-hidden="true"></video><figcaption class="poster">Gurun</figcaption></figure><figure><video muted loop playsinline preload="none" src="https://arulbarker.github.io/panduan/aset/arena-gila/hutan.mp4" poster="https://arulbarker.github.io/panduan/aset/arena-gila/hutan.webp" aria-hidden="true"></video><figcaption class="poster">Hutan</figcaption></figure><figure><video muted loop playsinline preload="none" src="https://arulbarker.github.io/panduan/aset/arena-gila/kota.mp4" poster="https://arulbarker.github.io/panduan/aset/arena-gila/kota.webp" aria-hidden="true"></video><figcaption class="poster">Kota senja</figcaption></figure></div>
+<div class="jalan"><img src="https://arulbarker.github.io/panduan/aset/arena-gila/jalan.webp" width="910" height="512" loading="lazy" alt="Jembatan berkelok di atas laut yang penuh rintangan, dibuat di Arena Gila"><div><h3>Bentuk jalannya kamu yang tentukan</h3><p>Seret titiknya untuk membuat tikungan dan tanjakan. Tambahkan tangga, atau biarkan jalannya terputus supaya mereka terjun.</p></div></div>
+</div></section>
+<div class="garis"></div>
+<section class="lebar"><div class="isi">
+<h2>22 cara membuat mereka jungkir balik</h2>
+<p class="ket">Pasang satu palu, atau susun lintasan penuh jebakan dan lihat siapa yang sampai garis finis.</p>
+<div class="tiga"><video muted loop playsinline preload="none" src="https://arulbarker.github.io/panduan/aset/arena-gila/palu.mp4" poster="https://arulbarker.github.io/panduan/aset/arena-gila/palu.webp" aria-hidden="true"></video><video muted loop playsinline preload="none" src="https://arulbarker.github.io/panduan/aset/arena-gila/palang.mp4" poster="https://arulbarker.github.io/panduan/aset/arena-gila/palang.webp" aria-hidden="true"></video><video muted loop playsinline preload="none" src="https://arulbarker.github.io/panduan/aset/arena-gila/menara.mp4" poster="https://arulbarker.github.io/panduan/aset/arena-gila/menara.webp" aria-hidden="true"></video></div>
+<ul class="daftar"><li>Palu Ayun</li><li>Lantai Pelesat</li><li>Lantai Lompat</li><li>Batu Gelinding</li><li>Lantai Rapuh</li><li>Palang Putar</li><li>Tembok Peti</li><li>Pendorong</li><li>Gerbang Turun</li><li>Karung Ayun</li><li>Dinding Dorong</li><li>Menara Balok</li><li>Kayu Gantung</li><li>Pintu Putar</li><li>Sikat Putar</li><li>Tiang Zig-zag</li><li>Tangga Balok</li><li>Pagar Kayu</li><li>Tumpukan Jerami</li><li>Bola Pantai</li><li>Bola Ringan</li><li>Pendorong Mini</li></ul>
+</div></section>
+
+<section class="terang"><div class="isi">
+<h2>Kameranya pindah sendiri</h2>
+<p class="ket">Biarkan otomatis, atau pilih sendiri dari tujuh pilihan kamera di tengah perekaman.</p>
+<div class="empat"><figure><video muted loop playsinline preload="none" src="https://arulbarker.github.io/panduan/aset/arena-gila/drone.mp4" poster="https://arulbarker.github.io/panduan/aset/arena-gila/drone.webp" aria-hidden="true"></video><figcaption>Drone</figcaption></figure><figure><video muted loop playsinline preload="none" src="https://arulbarker.github.io/panduan/aset/arena-gila/tanah.mp4" poster="https://arulbarker.github.io/panduan/aset/arena-gila/tanah.webp" aria-hidden="true"></video><figcaption>Dekat tanah</figcaption></figure><figure><video muted loop playsinline preload="none" src="https://arulbarker.github.io/panduan/aset/arena-gila/wajah.mp4" poster="https://arulbarker.github.io/panduan/aset/arena-gila/wajah.webp" aria-hidden="true"></video><figcaption>Wajah</figcaption></figure><figure><video muted loop playsinline preload="none" src="https://arulbarker.github.io/panduan/aset/arena-gila/kejar.mp4" poster="https://arulbarker.github.io/panduan/aset/arena-gila/kejar.webp" aria-hidden="true"></video><figcaption>Kejar</figcaption></figure></div>
+<div class="bentuk"><figure><video class="hp" muted loop playsinline preload="none" src="https://arulbarker.github.io/panduan/aset/arena-gila/tegak.mp4" poster="https://arulbarker.github.io/panduan/aset/arena-gila/tegak.webp" aria-hidden="true"></video><figcaption>Tegak untuk Shorts, TikTok, dan Reels</figcaption></figure>
+<figure><video class="tv" muted loop playsinline preload="none" src="https://arulbarker.github.io/panduan/aset/arena-gila/menara.mp4" poster="https://arulbarker.github.io/panduan/aset/arena-gila/menara.webp" aria-hidden="true"></video><figcaption>Mendatar untuk video panjang YouTube</figcaption></figure></div>
+</div></section>
+<div class="garis"></div>
+<section class="harga"><div class="isi">
+<div><h2>Bayar sekali, rekam sepuasnya</h2><p class="angka poster">199rb</p>
+<p class="sekali">Tanpa langganan dan tanpa biaya per video.</p>
+<a class="beli" href="https://lynk.id/arullagi/d4v4x8rw09x3/checkout">Ambil Arena Gila</a><p class="bawah">Tautan unduh muncul setelah pembayaran berhasil.</p></div>
+<ul class="dapat"><li><b>20 dino</b>, dari Raptor sampai Mosasaurus</li><li><b>22 rintangan</b> dan pengatur jalan</li><li><b>4 arena</b>: laut, gurun, hutan, kota senja</li><li><b>7 pilihan kamera</b>, lengkap dengan gerak lambat</li><li><b>Video 1080p</b>, mendatar dan tegak</li><li><b>Musik dan suara</b> di dalam video</li><li><b>Contoh siap pakai</b> dan panduan di dalam aplikasi</li><li><b>Pembaruan aplikasi</b> otomatis</li></ul>
+</div></section>
+
+<section class="terang faq"><div class="isi"><h2>Sebelum kamu beli</h2><div class="tanya"><details><summary>Laptop saya kuat?</summary><p>Arena Gila berjalan di Windows 10 dan 11. Kalau gerakannya berat, nyalakan Mode ringan atau kurangi jumlah dinonya.</p></details><details><summary>Saya belum pernah bikin animasi. Bisa?</summary><p>Bisa. Kamu tidak menggambar atau menggerakkan apa pun. Mulai dari contoh yang sudah jadi, ganti dinonya, lalu tekan Main. Saat pertama dibuka, aplikasinya menunjukkan langkahnya satu per satu.</p></details><details><summary>Bisa di HP atau Mac?</summary><p>Belum. Saat ini hanya untuk komputer dan laptop Windows.</p></details><details><summary>Satu pembelian untuk berapa komputer?</summary><p>Satu komputer. Kalau kamu masuk di komputer baru, komputer yang lama otomatis keluar. Masuknya cukup dengan email yang dipakai saat membeli.</p></details><details><summary>Harus selalu online?</summary><p>Internet dibutuhkan saat masuk pertama kali, lalu paling lama tiga hari sekali.</p></details><details><summary>Ada makhluk selain 20 dino itu?</summary><p>Versi ini berisi 20 dino yang kamu lihat di atas. Paket makhluk tambahan dijual terpisah.</p></details><details><summary>Videonya pasti ramai dan bisa dimonetisasi?</summary><p>Tidak ada aplikasi yang bisa memastikan itu. Arena Gila membuat videonya, sedangkan ide, judul, dan rajin mengunggah tetap bagianmu. Monetisasi diputuskan oleh YouTube.</p></details></div></div></section>
+
+<section class="tutup"><div class="isi">
+<h2>Duel pertamamu bisa jadi malam ini</h2>
+<img class="raja" src="https://arulbarker.github.io/panduan/aset/arena-gila/d-giga.webp" alt="Giganotosaurus membuka mulut" loading="lazy">
+<div class="akhir"><a class="beli" href="https://lynk.id/arullagi/d4v4x8rw09x3/checkout">Mulai dari duel pertama</a><p class="bawah">Rp199.000 sekali bayar, untuk Windows 10 dan 11.</p></div>
+<p class="hukum">Arena Gila dibuat terpisah dan tidak berafiliasi dengan YouTube, TikTok, Instagram, atau pembuat simulator lain. Jumlah tayangan di halaman ini milik channel lain dan bukan janji hasil. Semua rekaman berlabel Arena Gila adalah keluaran asli aplikasinya.</p>
+</div></section>
+</div>
+<script>
+(function(){var r=document.getElementById("ag-ring");if(!r||r.dataset.siap)return;r.dataset.siap=1;
+var k=[].slice.call(document.querySelectorAll("#ag-kandang button")),f=[r.querySelector(".kiri"),r.querySelector(".kanan")],p=[0,0],giliran=0;
+k.forEach(function(b,i){if(b.dataset.d==="trex")p[0]=i;if(b.dataset.d==="spino")p[1]=i});
+function gambar(gerak){f.forEach(function(x,n){var b=k[p[n]];x.querySelector("img").src=b.querySelector("img").src;x.querySelector("figcaption").textContent=b.dataset.n});
+k.forEach(function(b,i){b.className=i===p[0]?"sudut-kiri":i===p[1]?"sudut-kanan":"";b.setAttribute("aria-pressed",i===p[0]||i===p[1])});
+if(gerak){r.classList.remove("masuk");void r.offsetWidth;r.classList.add("masuk")}}
+k.forEach(function(b,i){b.addEventListener("click",function(){if(i===p[0]||i===p[1])return;p[giliran]=i;giliran=1-giliran;gambar(true)})});
+document.getElementById("ag-acak").addEventListener("click",function(){var a=p[0],b=p[1];do{p[0]=Math.floor(Math.random()*k.length);p[1]=Math.floor(Math.random()*k.length)}while(p[0]===p[1]||(p[0]===a&&p[1]===b));gambar(true)});
+gambar(false);
+var t=document.getElementById("ag-putar"),u=t.parentNode.querySelector("video");u.controls=false;t.addEventListener("click",function(){u.play()});u.addEventListener("play",function(){t.hidden=true;u.controls=true});
+document.querySelectorAll(".ag .bingkai[data-yt]").forEach(function(a){a.addEventListener("click",function(e){if(e.ctrlKey||e.metaKey)return;e.preventDefault();if(a.querySelector("iframe"))return;var w=document.createElement("iframe");w.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";w.allowFullscreen=true;w.referrerPolicy="strict-origin-when-cross-origin";w.title=a.getAttribute("aria-label");w.src="https://www.youtube-nocookie.com/embed/"+a.getAttribute("data-yt")+"?autoplay=1&rel=0&playsinline=1&start="+(a.getAttribute("data-mulai")||0);a.textContent="";a.appendChild(w)})});
+var v=document.querySelectorAll(".ag video[loop]");
+if(matchMedia("(prefers-reduced-motion:reduce)").matches){v.forEach(function(x){x.removeAttribute("autoplay");x.pause()});return}
+var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){var q=x.target.play();q&&q.catch(function(){})}else x.target.pause()})},{rootMargin:"100px"});
+v.forEach(function(x){x.muted=true;o.observe(x)})})();
+</script>
